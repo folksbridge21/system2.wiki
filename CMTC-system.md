@@ -45,7 +45,7 @@ Puppet Stayman<br/>
 
 
 # 2C Open
-Kokish
+[Kokish](https://github.com/folksbridge21/system2/wiki/Kokish)
 
 # Slam Bidding
 RKC 14/30<br/>
