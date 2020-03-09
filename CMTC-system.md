@@ -30,7 +30,7 @@ reverse bergen <br/>
 garbage stayman.<br/>
 Smolen<br/>
 Lebensohl<br/>
-Overcall over partner’s 1NT
+Overcall over partner’s 1NT<br/>
 Jacobe transfer<br/>
  
 
