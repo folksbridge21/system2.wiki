@@ -1,0 +1,9 @@
+* 2C-2D-2H-2S-2NT: 25-26
+* 2C-2D-2H-2S-2NT-3C/3D: C+H/D+H
+* 2C-2D-2H-2S-3H/3S: H/S single suit
+* 2C-2D-2S-2N-3C/3D: S+C/D
+* bypassing the relay - transfer to 6+ broken suit
+* 2C-2D-2H-2NT: transfer to C
+* 2C-2D-2H-3C: transfer to D
+* 2C-2D-2H-3D: transfer to H
+* 2C-2D-2H-3H: transfer to S
