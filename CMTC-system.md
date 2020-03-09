@@ -1,6 +1,6 @@
 # ****One Minor Open****
 1C- 2+ <br/>
-Wolff signoff <br/>
+ [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 Ingberman <br/>
 Walsh 1 Diamond <br/>
 XYZ  <br/>
