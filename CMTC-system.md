@@ -30,7 +30,7 @@ reverse bergen <br/>
 garbage stayman.<br/>
 Smolen<br/>
 Lebensohl<br/>
-Overcall over partner’s 1NT<br/>
+[Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 Jacobe transfer<br/>
  
 
