@@ -30,7 +30,7 @@ reverse bergen <br/>
 garbage stayman.<br/>
 Smolen<br/>
 Lebensohl<br/>
-inference after 1NT: system on for X and 2C; XX: transfer to 2C; X after overcall: negative<br/>
+Overcall over partner’s 1NT
 Jacobe transfer<br/>
  
 
