@@ -1,4 +1,4 @@
-**(1x)-1Y-(z)-**double (Snapdragon)
+(1x)-1Y-(z)-X (Snapdragon)
 
 Competing values (7+ HCP, a decent 5-card suit, tolerance of partner‘s suit) o Lead direction
 Possible double fit with partner
