@@ -3,7 +3,7 @@
 Wolff signoff <br/>
 Ingberman <br/>
 Walsh 1 Diamond <br/>
-XYZ (over 1x1y1NT) <br/>
+XYZ  <br/>
 inverted minor, Jordan <br/>
 1c-1M-2M-2NT: 33433 <br/>
 ( 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
