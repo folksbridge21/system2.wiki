@@ -4,7 +4,7 @@
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 Walsh 1 Diamond <br/>
 XYZ  <br/>
-inverted minor <br/>
+[Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 Jordan <br/>
 1c-1M-2M-2NT: 33433 <br/>
 ( 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
