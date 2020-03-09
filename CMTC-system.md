@@ -29,7 +29,7 @@ reverse bergen <br/>
 2S range asking, 2NT transfer to D, 3C puppet, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 garbage stayman.<br/>
 Smolen<br/>
-Lebensohl<br/>
+[Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 Jacobe transfer<br/>
  
