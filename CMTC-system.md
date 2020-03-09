@@ -61,7 +61,7 @@ Michaels <br/>
 Maximal Overcall Double<br/>
 Lebensohl<br/>
 Snapdragon double<br/>
-modified Cappelletti (2C-2 Majors, 2D- 1 Major, 2H-H and minor, 2S-S and minor, X - 4M5m)<br/>
+Modified Cappelletti (2C-2 Majors, 2D- 1 Major, 2H-H and minor, 2S-S and minor, X - 4M5m)<br/>
 Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
 negative double to 4H<br/>
 supportive double to 2H <br/>
