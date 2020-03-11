@@ -91,9 +91,8 @@ Opps overcall 1NT
 
 
 ## Major Open
-1S-3C and reverse bergen<br/>
 1H-2S sequence<br/>
-Serious 3NT?
+
 
 ## 1NT open
 1NT (X) ?
@@ -106,7 +105,6 @@ Serious 3NT?
 2C - 2D - 3H/3S (4HS+5D)
 2C - 2NT (55 minors)
 
-Lebensohl
 
 
 
