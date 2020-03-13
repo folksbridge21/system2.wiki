@@ -74,16 +74,13 @@ against Precision:
 (1C)-1S: S+minor
 (1C)-1NT: C+D
 
+1m-(1NT)-capp<br/>
+
 # Signalling
 UDCA<br/>
 
 
 # Discussion Points
-## minor open
-bid after 1D-1H/S-3C<br/>
-1C-1H-2D reverse <br/>
-Opps overcall 1NT
-1C-X-2D?
 1m-(1NT)-capp?
 1C-1H-3H(solid D?)
 1H-(1NT)-2NT (55 minors?)
