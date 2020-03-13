@@ -76,7 +76,7 @@ against Precision:
 
 1m-(1NT)-capp<br/>
 
-Against NT/Michaels overcalls <br/>
+Against NT/Michaels overcalls:High-high/Low-low <br/>
 
 # Signalling
 UDCA<br/>
