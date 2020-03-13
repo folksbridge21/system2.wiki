@@ -4,7 +4,7 @@
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 Walsh 1 Diamond <br/>
 [Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
-[XYZ](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
+[XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 Jordan <br/>
 1c-1M-2M-2NT: 33433 <br/>
@@ -14,7 +14,7 @@ Jordan <br/>
 3S = 3 card, Maximum, shortness in the lower unbid suit <br/>
 3N = 3 card, Maximum, shortness in the higher unbid suit <br/>
 4M = 4 card, Maximum)<br/>
-Reverse Flannery<br/>
+
 
 
 # One Major Open <br/>
