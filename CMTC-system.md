@@ -50,6 +50,7 @@ Puppet Stayman<br/>
 # Slam Bidding
 RKC 14/30<br/>
 [Minorwood](https://github.com/folksbridge21/system2/wiki/Minorwood)<br/>
+Voidwood<br/>
 
 
 # Gampling 3NT
