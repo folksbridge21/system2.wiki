@@ -52,7 +52,7 @@ RKC 14/30<br/>
 [Minorwood](https://github.com/folksbridge21/system2/wiki/Minorwood)<br/>
 [Voidwood](https://github.com/folksbridge21/system2/wiki/Voidwood)<br/>
 [Pick a Slam](https://github.com/folksbridge21/system2/wiki/Pick-a-Slam)<br/>
-Voluntary Bid of 5 of a Major<br/>
+[Voluntary Bid of 5 of a Major](https://github.com/folksbridge21/system2/wiki/Voluntary-Bid-of-5-of-a-Major)<br/>
 
 
 # Gampling 3NT
