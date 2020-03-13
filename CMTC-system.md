@@ -14,7 +14,7 @@ Jordan <br/>
 3S = 3 card, Maximum, shortness in the lower unbid suit <br/>
 3N = 3 card, Maximum, shortness in the higher unbid suit <br/>
 4M = 4 card, Maximum)<br/>
-
+Reverse Flannery<br/>
 
 
 # One Major Open <br/>
@@ -80,7 +80,6 @@ UDCA<br/>
 
 # Discussion Points
 ## minor open
-Reverse Flannery<br/>
 bid after 1D-1H/S-3C<br/>
 1C-1H-2D reverse <br/>
 Opps overcall 1NT
@@ -89,21 +88,12 @@ Opps overcall 1NT
 1C-1H-3H(solid D?)
 1H-(1NT)-2NT (55 minors?)
 
-
-
-## Major Open
-1H-2S sequence<br/>
-
-
 ## 1NT open
 1NT (X) ?
 
 ## Against NT/Michaels overcalls
 
-1M - (X) - transfer?
-
 2C Open
-2C - 2D - 3H/3S (4HS+5D)
 2C - 2NT (55 minors)
 
 
