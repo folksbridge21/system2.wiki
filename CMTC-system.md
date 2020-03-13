@@ -76,6 +76,8 @@ against Precision:
 
 1m-(1NT)-capp<br/>
 
+Against NT/Michaels overcalls <br/>
+
 # Signalling
 UDCA<br/>
 
@@ -85,10 +87,7 @@ UDCA<br/>
 1C-1H-3H(solid D?)
 1H-(1NT)-2NT (55 minors?)
 
-## 1NT open
-1NT (X) ?
 
-## Against NT/Michaels overcalls
 
 2C Open
 2C - 2NT (55 minors)
