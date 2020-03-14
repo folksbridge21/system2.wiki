@@ -1,6 +1,6 @@
 Double  	
-* Penalty (particularly against a weak 1NT).
-* A 4-card major with a longer minor.
+* Penalty (against a weak 1NT).
+* A 4-card major with a longer minor (against strong NT)
 
 2C 	At least 5-4 or 4-5 in hearts and spades. <br/>
 2D 	5+ hearts or 5+ spades (no side suit).<br/>
