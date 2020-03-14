@@ -64,7 +64,7 @@ Michaels <br/>
 Maximal Overcall Double<br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
 [Snapdragon Double](https://github.com/folksbridge21/system2/wiki/Snapdragon-Double)<br/>
-[Wolsey](https://github.com/folksbridge21/system2/wiki/Wolsey)(2C-2 Majors, 2D- 1 Major, 2H-H and minor, 2S-S and minor, X - 4M5m)<br/>
+[Wolsey](https://github.com/folksbridge21/system2/wiki/Wolsey)(2C-2 Majors, 2D- 1 Major, 2H-H and minor, 2S-S and minor, X - 4M5m; after X: 2C asks partner to show minor, 2D asks partner to show major, 2H/2S is natural to play)<br/>
 Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
 negative double to 4H<br/>
 supportive double to 2H <br/>
