@@ -1,3 +1,8 @@
+### XYZ is on for passed hand
+### XYZ is on after opp's takeout X
+### XYZ if off after opp's overcall
+
+
 * 2♣ -relay to 2♦. 
 * 2♦ Artificial and game forcing.
 * 2♥/2♠ Natural, to play.
