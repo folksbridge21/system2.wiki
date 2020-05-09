@@ -1,4 +1,4 @@
-* 2C-2D-2H-2S-2NT: 25-26
+* 2C-2D-2H-2S-2NT: 25-26, transfer and all system are still ON even though declarer will not be changed
 * 2C-2D-2H-2S-2NT-3C/3D: C+H/D+H
 * 2C-2D-2H-2S-3H/3S: H/S single suit
 * 2C-2D-2S-2N-3C/3D: S+C/D
