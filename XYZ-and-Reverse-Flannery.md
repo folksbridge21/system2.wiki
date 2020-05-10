@@ -16,6 +16,8 @@
 * 1m-2H/S-2NT-3H/S: extra length in the bid major (5-5, 6-4, etc...)
 * 1m-2H/S-2NT-3NT: max hand, 5-4-2-2
 * 1m-2H/S-2NT-4H: 6-5 or longer in major
+* 1C-1H-1NT-2S?
+* 1C-1S-1NT-2H: 5S4H GF
 
 Scenario Analysis:
 | Responder Hand Strength  | Major Length | First Response |
