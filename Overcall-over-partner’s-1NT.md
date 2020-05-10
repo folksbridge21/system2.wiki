@@ -23,8 +23,7 @@
 
 
 ## * 1NT-(2D/2H/2S)-: system off
-* 1NT-(2D/2H/2S)-X: negative double, usually denies stopper in oppo suit, invitational or
-* better
+* 1NT-(2D/2H/2S)-X: negative double, usually denies stopper in oppo suit, invitational or better
 * Play Lebensohl after this
 * 1NT-(2H)-2S/3C/3D: natural, non-forcing
 * 1NT-(2H)-3H: singleton H, GF
