@@ -1,6 +1,8 @@
-* 1C - 2C or 1D - 2D
-* On with passed hand
-* Off after X or overcall
-* 1c-2c-2nt waiting
-* 1c-2c-3c weak suggest pass
-* opener bid new suit - cheapest stoppers
+* 1m-2m: Inverted minor
+* 2D = 2-3 card C
+* 2H = GF semi-BAL （2245）
+* 2S = Min un-balanced (2N ask shortness)
+* 2NT = Max(16+ hcp), balanced
+* 3m = Min Bal
+* 3 new suit = Max un-balanced (short in the bid suit)
+* 3NT = 14-15 hcp, balanced
