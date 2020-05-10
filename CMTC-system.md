@@ -21,7 +21,7 @@ Jordan <br/>
 Jordan <br/>
 Jacoby <br/> 
 splinter <br/>
-Mini-splinter <br/>
+[Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
 reverse drury <br/>
 reverse bergen <br/>
 
