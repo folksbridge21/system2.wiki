@@ -1,7 +1,10 @@
 A jump shift or jump reverse (by opener or responder) to show a 4 card fit, a singleton or void in the named suit, and 16+ distributional points, and invitational values
+One major opening, bid 3 level the other major mini splinter, opener relay to ask, responder bid singleton or void
 
 1♠-pass-3♥*(singleton somewhere) – to ask, bid next step (3♠)
 Then 4C, 4D, 4H show singletons (direct bids)
 
 1♥ -pass-3♠*(singleton	somewhere) – 3NT to ask, 4♣ - 4♦ show singletons and 4♥ show spades
+
+1H/1S-3NT: to play
 
