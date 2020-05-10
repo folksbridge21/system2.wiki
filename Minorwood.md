@@ -1,9 +1,13 @@
-1D-2D-3NT- 4D - 4H : next bid shows no slam interest
+When is 4m minorwood: 
+1D-(P)-2D-(2S)-3S-(P)-4D
+1D-(1S)-2S-(3S)-4D?
+1D-(1S)-2S-(3S)-X?
 
-1D-2D-3NT- 4D - 4H-4S: continue to as KC
+Response to minorwood:
+4m+1: no interest, relay is continuing asking
+others, 14/03/25, after response, adding one level to ask Q, adding two level to ask K (skip 5m)
 
-1C-2C-3C- 4C-4D: no interest
-
-1C-2C-3C- 4C-4D-4H: continue to ask KC
-
-1C-2C-3C- 4C-4H/4S/4nt/5c: 14.03,22,22
+4C-4H-4S: Q ask
+4C-4H-4NT: K ask, answer specific K
+4C-4S-4NT: Q ask
+4C-4S-5D: K ask
