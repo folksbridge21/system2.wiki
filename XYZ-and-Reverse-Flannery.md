@@ -1,6 +1,6 @@
 ### XYZ is on for passed hand
 ### XYZ is on after opp's takeout X
-### XYZ if off after opp's overcall
+### XYZ is off after opp's overcall
 
 
 * 2♣ -relay to 2♦. 
