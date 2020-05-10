@@ -1,7 +1,7 @@
-## (2S)-X: 13-14 pts, Lebensohl is ON.
+## (2S)-X: Lebensohl is ON.
 * (2S)-X-(P)-2NT: relay to 3C, 0-7 pts
 * (2S)-X-(P)-2NT-3C: finish relay
-* (2S)-X-(P)-2NT-3C-3S: 4 card H, no stopper in S, GF
+* (2S)-X-(P)-2NT-3C-3S: 4 card H, no stopper in S, GF (slow deny)
 * (2S)-X-(P)-3S: 4 card H without stopper in S
 * (2S)-X-(P)-2NT-3C-3NT: 4 card H, with stopper in S, GF
 * (2S)-X-(P)-2NT-3C-4C: slam interest
@@ -14,6 +14,7 @@
 * (2H)-X-(P)-2NT: relay to 3C, 0-7 pts
 * (2H)-X-(P)-2NT-3C-3S: invitational, promise 4 card S
 * (2H)-X-(P)-2NT-3C-3H: GF, promise 4 card S, no stopper in H
+* (2H)-X-(P)-3H: GF,
 * (2H)-X-(P)-3S: invitational, promise 5 card S
 * (2H)-X-(P)-2NT-3C-3NT: 4 card S with stopper in H, GF
 
