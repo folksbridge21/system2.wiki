@@ -1,4 +1,4 @@
-When is 4m minorwood: 
+When is 4m minorwood: </br>
 1D-(P)-2D-(2S)-3S-(P)-4D
 1D-(1S)-2S-(3S)-4D?
 1D-(1S)-2S-(3S)-X?
