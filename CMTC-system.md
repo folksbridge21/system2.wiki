@@ -28,7 +28,8 @@ reverse bergen <br/>
 
 # 1NT Open
 Stayman/puppet stayman/garbage stayman (only 4-4-4-1 weak hand) <br/>
-Four-way transfers, [Super Accept] (https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer), 2S range asking min opening respond 2NT <br/>
+Four-way transfers, 2S range asking min opening respond 2NT <br/>
+[Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 [Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
 [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
