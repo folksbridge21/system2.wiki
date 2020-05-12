@@ -1,3 +1,13 @@
+## Weak hand:
+
+## Invitational hand:
+
+## GF
+
+## Slam:
+
+Reference: http://kwbridge.com/leb.htm <br/>
+
 ## (2S)-X: Lebensohl is ON.
 * (2S)-X-(P)-2NT: relay to 3C, 0-7 pts
 * (2S)-X-(P)-2NT-3C: finish relay
