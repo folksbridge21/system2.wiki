@@ -27,7 +27,9 @@ reverse bergen <br/>
 
 
 # 1NT Open
-2S range asking, 2NT transfer to D, 3C puppet, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
+Stayman/puppet stayman/garbage stayman (only 4-4-4-1 weak hand) <br/>
+Four-way transfers, super accept, 2S range asking min opening respond 2NT <br/>
+3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 [Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
 [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
@@ -60,39 +62,30 @@ RKC 14/30<br/>
 
 
 # Defensive Bidding
-Michaels & Unusual vs. Unusual(TBU) <br/>
-Maximal Overcall Double<br/>
+Unusual vs. unusual inc. Michaels <br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
+Maximal Overcall Double<br/>
 [Snapdragon Double](https://github.com/folksbridge21/system2/wiki/Snapdragon-Double)<br/>
 [Wolsey](https://github.com/folksbridge21/system2/wiki/Wolsey)<br/>
+[Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
+against Precision: <br/>
+* (1C)-Dbl: H+S, at least 4-4 <br/>
+* (1C)-1D: single suited <br/>
+* (1C)-1H: H+minor <br/>
+* (1C)-1S: S+minor <br/>
+* (1C)-1NT: C+D <br/>
 negative double to 4H<br/>
 supportive double to 2H <br/>
 responsive double to 3S<br/>
-against Precision: 
-(1C)-Dbl: H+S, at least 4-4
-(1C)-1D: single suited
-(1C)-1H: H+minor
-(1C)-1S: S+minor
-(1C)-1NT: C+D
-
-1m-(1NT)-capp<br/>
-
-Against NT/Michaels overcalls:High-high/Low-low <br/>
-
 # Signalling
 UDCA<br/>
 
 
 # Discussion Points
-1m-(1NT)-capp?
 1C-1H-3H(solid D?)
 1H-(1NT)-2NT (55 minors?)
 
-
-
-2C Open
-2C - 2NT (55 minors)
 
 
 
