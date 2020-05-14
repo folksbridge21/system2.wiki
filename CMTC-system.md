@@ -63,7 +63,7 @@ RKC 14/30<br/>
 
 
 # Defensive Bidding
-Unusual vs. unusual inc. Michaels <br/>
+[Unusual vs. unusual inc. Michaels](https://github.com/folksbridge21/system2/wiki/Unusual-vs.-unusual-inc.-Michaels) <br/>
 [Leaping-Michaels](https://github.com/folksbridge21/system2/wiki/Leaping-Michaels) <br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
 Maximal Overcall Double<br/>
