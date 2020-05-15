@@ -3,7 +3,6 @@
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 Walsh 1 Diamond <br/>
-[Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 Jordan <br/>
