@@ -68,7 +68,7 @@ RKC 14/30<br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
 Maximal Overcall Double<br/>
 [Snapdragon Double](https://github.com/folksbridge21/system2/wiki/Snapdragon-Double)<br/>
-[Wolsey](https://github.com/folksbridge21/system2/wiki/Wolsey)<br/>
+[Woolsey](https://github.com/folksbridge21/system2/wiki/Wolsey)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
 against Precision: <br/>
