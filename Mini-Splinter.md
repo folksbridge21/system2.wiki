@@ -6,5 +6,5 @@ Then 4C, 4D, 4H show singletons (direct bids)
 
 1♥ -pass-3♠*(singleton	somewhere) – 3NT to ask, 4♣ - 4♦ show singletons and 4♥ show spades
 
-1H/1S-3NT: to play
+1H/1S-3NT: 4333 to play
 
