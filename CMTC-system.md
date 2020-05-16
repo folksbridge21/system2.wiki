@@ -5,7 +5,7 @@
 Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
-Jordan 2NT<br/>
+[Response over takeout X](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double)
 1c-1M-2M-2NT: 33433 <br/>
 ( 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
 3D = 3 card, Minimum, shortness in the higher unbid suit <br/>
@@ -23,6 +23,7 @@ splinter <br/>
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
 reverse drury <br/>
 reverse bergen <br/>
+[Jordan 2NT](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double)
 
 
 # 1NT Open
