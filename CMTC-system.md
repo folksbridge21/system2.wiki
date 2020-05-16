@@ -17,7 +17,6 @@ Walsh 1 Diamond <br/>
 
 
 # One Major Open <br/>
-Jordan <br/>
 Jacoby <br/> 
 splinter <br/>
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
