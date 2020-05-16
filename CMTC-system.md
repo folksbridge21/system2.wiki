@@ -5,7 +5,7 @@
 Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
-Jordan <br/>
+Jordan 2NT<br/>
 1c-1M-2M-2NT: 33433 <br/>
 ( 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
 3D = 3 card, Minimum, shortness in the higher unbid suit <br/>
