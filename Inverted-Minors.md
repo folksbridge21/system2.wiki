@@ -1,5 +1,5 @@
 * 1m-2m: Inverted minor
-* off after takeout X, off after overcall
+* on with passed hand, off after takeout X, off after overcall
 * 2D = 2-3 card C
 * 2H = GF semi-BAL （2245）
 * 2S = Min un-balanced (2N ask shortness)
