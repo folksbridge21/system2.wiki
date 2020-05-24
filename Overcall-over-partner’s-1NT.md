@@ -14,19 +14,17 @@
 * 1NT-(X)-2S: S
 
 
-## * 1NT-(2C)-: system on over non-Landy (if 2C doesn’t mean 2 majors)
+## * 1NT-(2C)-: system on
 * 1NT-(2C)-X: stayman
 * 1NT-(2C)-2D: transfer
 * 1NT-(2C)-2H: transfer
 * 1NT-(2C)-2S: range asking
 * 1NT-(2C)-2NT: transfer to D
 
-
 ## * 1NT-(2D/2H/2S)-: system off
 * 1NT-(2D/2H/2S)-X: negative double, usually denies stopper in oppo suit, invitational or better
 * Play Lebensohl after this
-* 1NT-(2H)-2S/3C/3D: natural, non-forcing
-* 1NT-(2H)-3H: singleton H, GF
+* 1NT-(2H)-2S: natural, non-forcing
 * 1NT-(2H)-3S: 5+S, GF
 
 ## * 1NT-(3C)-:
