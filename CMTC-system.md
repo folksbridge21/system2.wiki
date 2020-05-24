@@ -54,7 +54,13 @@ Puppet Stayman<br/>
 
 
 # 2C Open
-[Kokish](https://github.com/folksbridge21/system2/wiki/Kokish)
+2C-2H/2S: suit with at least 2 honors <br/>
+2C-2D: waiting <br/>
+2C-2D-2S-3C: double negative <br/>
+2C-2D-3C-3D: double negative, 2C-2D-3C-3D-3H/3S: forcing one round (new suit), responder pick one suit <br/>
+[Kokish](https://github.com/folksbridge21/system2/wiki/Kokish) <br/>
+2C-(something)-pass: GF <br/>
+2C-(something)-X/XX: double negative <br/>
 
 # Slam Bidding
 RKC 14/30<br/>
