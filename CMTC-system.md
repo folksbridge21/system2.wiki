@@ -17,6 +17,12 @@ Walsh 1 Diamond <br/>
 
 
 # One Major Open <br/>
+1H/S-(X)-2H/2S: 3 card support, <=8 pts <br/>
+1H/S-(X)-3D/3H: 4 card support, 8-10 pts <br/>
+1H/S-(x)-1NT: 3 card support, 8-10 pts <br/>
+1H/S-(X)-2NT: 3-4 card support, 11-12 pts <br/>
+1H/S-(X)-XX: indicate no major support, 9+ pts <br/>
+1H/S-(X)-2C/2D: natural, non-forcing, <10 pts <br/>
 Jacoby <br/> 
 splinter <br/>
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
