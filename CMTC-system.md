@@ -13,6 +13,7 @@ Walsh 1 Diamond <br/>
 3S = 3 card, Maximum, shortness in the lower unbid suit <br/>
 3N = 3 card, Maximum, shortness in the higher unbid suit <br/>
 4M = 4 card, Maximum)<br/>
+1D-1M-3C: artificial GF <br/>
 
 
 
@@ -23,13 +24,13 @@ Walsh 1 Diamond <br/>
 1H/S-(X)-2NT: 3-4 card support, 11-12 pts <br/>
 1H/S-(X)-XX: indicate no major support, 9+ pts <br/>
 1H/S-(X)-2C/2D: natural, non-forcing, <10 pts <br/>
-Jacoby <br/> 
+Jacoby: 1S-2NT-3C/3D/3H: singleton, 1S-2NT-3S: max hand (18+), 1S-2NT-3NT: median (16-18), 1S-2NT-4S: min hand, 1S-2NT-4C/4D/4H: 5 card suit <br/> 
 splinter <br/>
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
 reverse drury <br/>
 reverse bergen <br/>
 [Jordan 2NT](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
-
+1H-1S-3C: artificial GF <br/>
 
 # 1NT Open
 Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
