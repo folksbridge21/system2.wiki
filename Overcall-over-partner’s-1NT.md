@@ -32,10 +32,10 @@
 ## * 1NT-(3C)-:
 * 1NT-(3C)-3D/3H/3S: natural gf
 * 1NT-(3C)-4C: 5-5 major
-* 1NT-(3C)-4D/4H: Texas transfer  ???
+* 1NT-(3C)-4D/4H: Texas transfer  
 * 1NT-(3C)-X: show strength, take-out oriented
 
-## * 1NT-(3D)-:
+## * 1NT-(3D)-:  all transfers are off
 * 1NT-(3D)-3H/3S: natural gf
 * 1NT-(3D)-4D: 5-5 major
 * 1NT-(3D)-4C: natural slam try (Kx, Qxx, x, AKxxxx, something like this, opener’s 4NT bid is to play, if accepts slam try opener will cuebid)
