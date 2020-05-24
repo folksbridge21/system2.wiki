@@ -1,7 +1,7 @@
-When is 4m minorwood: </br>
-1D-(P)-2D-(2S)-3S-(P)-4D
-1D-(1S)-2S-(3S)-4D?
-1D-(1S)-2S-(3S)-X?
+When is 4m minorwood: <br/>
+1D-(P)-2D-(2S)-3S-(P)-4D<br/>
+1D-(1S)-2S-(3S)-4D?<br/>
+1D-(1S)-2S-(3S)-X?<br/>
 
 Response to minorwood:
 4m+1: no interest, relay is continuing asking
