@@ -90,15 +90,15 @@ against Precision: <br/>
 * (1C)-1S: S+minor <br/>
 * (1C)-1NT: C+D <br/>
 negative double to 4H<br/>
-supportive double to 2H <br/>
+supportive double to 2S <br/>
 responsive double to 3S<br/>
 # Signalling
 UDCA<br/>
 
 
 # Discussion Points
-1C-1H-3H(solid D?)
-1H-(1NT)-2NT (55 minors?)
+
+1H-(1NT)-2NT (55 minors) - confirmed
 
 
 
