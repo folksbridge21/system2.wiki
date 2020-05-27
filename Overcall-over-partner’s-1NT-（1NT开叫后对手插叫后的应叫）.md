@@ -8,7 +8,7 @@
 
 ## * 1NT-(2D/2H/2S)-: system off
 * 1NT-(2D/2H/2S)-X: negative double, usually denies stopper in oppo suit, invitational or better
-* Play Lebensohl after this
+* [Lebensol after 1nt ](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)
 * 1NT-(2H)-2S: natural, non-forcing
 * 1NT-(2H)-3S: 5+S, GF
 
