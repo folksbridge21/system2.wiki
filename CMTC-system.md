@@ -122,12 +122,13 @@ responsive double to 3S<br/>
 # Signalling
 UDCA<br/>
 
-# Compete Bidding,对高花的4张支持，我们用mix raise, 3M-1， 跳叫。表示建设性加叫的实力
-(1C)-1S-(P)-2S: 3 card support, 6-10 pts
-(1C)-1S-(P)-3H: 4 card support, 8-10 pts： mix raise
-(1C)-1S-(P)-2C: 3-4 card support, 11+pts
-(1C)-1S-(P)-3S: 4 card support, preempt
-1S-(X/2C)-3H: 4 card support. 8-10 pts
+# Compete Bidding
+对高花的4张支持，我们用mix raise, 3M-1， 跳叫。表示建设性加叫的实力<br/>
+> (1C)-1S-(P)-2S: 3 card support, 6-10 pts <br/>
+> (1C)-1S-(P)-3H: 4 card support, 8-10 pts： mix raise <br/>
+> (1C)-1S-(P)-2C: 3-4 card support, 11+pts <br/>
+> (1C)-1S-(P)-3S: 4 card support, preempt <br/>
+> 1S-(X/2C)-3H: 4 card support. 8-10 pts <br/>
 
 # Discussion Points
 
