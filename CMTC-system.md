@@ -32,6 +32,8 @@ splinter <br/>
 
 reverse bergen <br/>
 [Jordan 2NT] （敌人加倍后2nt是对开叫高花的有限加叫） <br/>
+1M (x) 1NT: 对开叫高花的建设性加叫 <br/>
+参考链接：  <br/>
 # 1NT Open
 Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
 低花转换：<br/>
