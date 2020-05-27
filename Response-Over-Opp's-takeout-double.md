@@ -1,9 +1,13 @@
 1C-X-XX - 10+ <br/>
 1C-X-1x - suit at one level forcing one round<br/>
-1H-X-2C; 1S-X-2H etc. 2/1 suit not forcing<br/>
-Jordan 2NT - 1H-X-2NT - 4+ 7-9 points<br/>
-2 level support: 1H(S)-X-2H(S) - 0-6, 3+ support <br/>
-1H-X-1NT: 6+ non-forcing, including 7-9, 3 support <br/>
+
+
+1H/S-(X)-2H/2S: 3 card support, <=8 pts
+1H/S-(X)-3D/3H: 4 card support, 8-10 pts
+1H/S-(x)-1NT: 3 card support, 8-10 pts
+1H/S-(X)-2NT: 3-4 card support, 11-12 pts
+1H/S-(X)-XX: indicate no major support, 9+ pts
+1H/S-(X)-2C/2D: natural, non-forcing, <10 pts
+
+
 xyz is on, drury is off, bergen is off, inverted minor is off<br/>
-
-
