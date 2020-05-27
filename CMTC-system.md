@@ -29,12 +29,16 @@ splinter <br/>
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
 reverse drury <br/>
 reverse bergen <br/>
-[Jordan 2NT](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
-1H-1S-3C: artificial GF <br/>
-
+[Jordan 2NT](htt
 # 1NT Open
 Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
-Four-way transfers, 2S/2NT range asking - transfer, adding one level shows no-like, adding two levels shows like <br/>
+低花转换：<br/>
+ 1NT-2S：  range asking  <br/>
+     * 1nt-2S-2NT, 低限；<br/>
+     * 1NT-2S-3C , 高限  <br/>_
+ 1NT 2NT, 5-5低花或者单套方片，<br/>
+     *  1NT-2NT-3C，不喜欢方片， <br/>
+     * 1NT-2NT-3D, 喜欢方片。<br/>
 [Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 3C Puppet stayman, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 [Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
