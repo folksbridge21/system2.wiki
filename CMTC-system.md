@@ -106,7 +106,7 @@ RKC 14/30<br/>
 
 争叫一无将被对手惩罚，用Dont约定叫逃叫：<br/>
 > 1c(1NT) X ? 2C: single suit; 2D+M, 2H: H+S, 2S: S <br/>
-mix raise exists in dedense bidding: 1c (1s) (p) 3H, spade and 8-10 P <br/>
+Mix raise exists in defense bidding: 1c (1s) (p) 3H, spade and 8-10 P <br/>
 
 [Unusual vs. unusual inc. Michaels](https://github.com/folksbridge21/system2/wiki/Unusual-vs.-unusual-inc.-Michaels) <br/>
 [Leaping-Michaels](https://github.com/folksbridge21/system2/wiki/Leaping-Michaels) <br/>
@@ -131,6 +131,8 @@ against Precision: <br/>
 > (1C)-1S-(P)-3S: 4 card support, preempt <br/>
 > 1S-(X/2C)-3H: 4 card support. 8-10 pts <br/>
 
+我们开叫后对手插叫1NT, 我们用CAPP来继续叫牌（仅对低花开叫）<br/>
+> 1C (1NT) 2C; 2c 是单套牌， 2d是双高花，加倍是惩罚 <br/>
 
 
 negative double to 4H<br/>
