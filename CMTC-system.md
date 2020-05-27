@@ -6,14 +6,20 @@ Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 [Response over takeout X](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
-1c-1M-2M-2NT: 33433 <br/>
+
+对应叫人的高花应叫三张支持，开叫人拿5-4-3-1不能自然的表示另外四张套时可以加叫应叫人的高花：
+1m 1H/1S 2H/2S <br/>
+应叫人启动2NT问叫 （应叫人高花通常只有4张），答叫如下：<br/>
+
+1c-1M-2M-2NT: 记忆要点： 33433 <br/>
 ( 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
 3D = 3 card, Minimum, shortness in the higher unbid suit <br/>
 3H = 4 card, Minimum <br/>
 3S = 3 card, Maximum, shortness in the lower unbid suit <br/>
 3N = 3 card, Maximum, shortness in the higher unbid suit <br/>
 4M = 4 card, Maximum)<br/>
-1D-1M-3C: artificial GF <br/>
+
+1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>p+
 
 
 
