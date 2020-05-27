@@ -101,7 +101,13 @@ RKC 14/30<br/>
 4C pass or correct, 4D ask short, 4NT ask side Q <br/>
 
 
+
 # Defensive Bidding
+
+争叫一无将被对手惩罚，用Dont约定叫逃叫：<br/>
+> 1c(1NT) X ? 2C: single suit; 2D+M, 2H: H+S, 2S: S <br/>
+mix raise exists in dedense bidding: 1c (1s) (p) 3H, spade and 8-10 P <br/>
+
 [Unusual vs. unusual inc. Michaels](https://github.com/folksbridge21/system2/wiki/Unusual-vs.-unusual-inc.-Michaels) <br/>
 [Leaping-Michaels](https://github.com/folksbridge21/system2/wiki/Leaping-Michaels) <br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
@@ -116,11 +122,6 @@ against Precision: <br/>
 * (1C)-1H: H+minor <br/>
 * (1C)-1S: S+minor <br/>
 * (1C)-1NT: C+D <br/>
-negative double to 4H<br/>
-supportive double to 2S <br/>
-responsive double to 3S<br/>
-# Signalling
-UDCA<br/>
 
 # Compete Bidding
 对高花的4张支持，我们用mix raise, 3M-1， 跳叫。表示建设性加叫的实力<br/>
@@ -129,6 +130,15 @@ UDCA<br/>
 > (1C)-1S-(P)-2C: 3-4 card support, 11+pts <br/>
 > (1C)-1S-(P)-3S: 4 card support, preempt <br/>
 > 1S-(X/2C)-3H: 4 card support. 8-10 pts <br/>
+
+
+
+negative double to 4H<br/>
+supportive double to 2S <br/>
+responsive double to 3S<br/>
+# Signalling
+UDCA<br/>
+
 
 # Discussion Points
 
