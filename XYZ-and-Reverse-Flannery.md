@@ -2,12 +2,18 @@
 ### XYZ is on after opp's takeout X
 ### XYZ is off after opp's overcall
 
-
+XYZ Convention: 
+1C 1H 1S/1NT or 1C 1D 1H/1S/1NT:
 * 2♣ -relay to 2♦. 
+> 1C-1H/1S-1NT-2C-2D-2H/S, 5M, invit
 * 2♦ Artificial and game forcing.
-* 2♥/2♠ Natural, to play.
 * 2NT - relay to 3C
 * 3♦/3♥/3♠ Strong suit or support – slam try.
+> 打XYZ, 所有邀叫都走2C, 逼叫可以用各种手段
+  应叫人不使用XYZ,跳叫新花都是5-5套, GF <BR/>
+  > like : 1D 1S 1NT 3C/3D/3H
+
+Reverse Flannery: 
 * 1m-2H: 5+S, 4+H, S>H, 7-9 points
 * 1m-2S: 5+S, 4+H, S>H, 10-11 points
 * 1m-2H/S-2NT: asking
