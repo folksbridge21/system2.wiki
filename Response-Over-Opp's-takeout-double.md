@@ -1,8 +1,8 @@
 低花开叫后：<br/> 
 1C-(X)-XX - 10+ <br/>
 1C-(X)-1x - suit at one level forcing one round<br/>
-1C-(X)-2C, 简单加叫，6-10
-1C (X) 2NT : 约旦2nt, 10-11p+
+1C-(X)-2C, 简单加叫，6-10 <br/>
+1C (X) 2NT : 约旦2nt, 10-11p+ <br/>
 
 高花开叫后：<br/>  
 1H/S-(X)-2H/2S: 3 card support, <=8 pts <br/>
