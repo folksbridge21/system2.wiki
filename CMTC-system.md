@@ -22,8 +22,8 @@ Walsh 1 Diamond <br/>
 我们用[Jacoby 2NT](https://github.com/folksbridge21/system2/wiki/Jacoby) 来表示13P+ 4张开叫高花平均/半均型的牌。<br/>
 我们用Reverse Bergen 表示4张开叫高花，低于12点的牌。<br/>
 
-Jacoby: 1S-2NT-3C/3D/3H: singleton, 1S-2NT-3S: max hand (18+), 1S-2NT-3NT: median (16-18), 1S-2NT-4S: min hand, 1S-2NT-4C/4D/4H: 5 card suit <br/> 
-splinter <br/>
+Splinter: 应叫人跳叫单张表示4张开叫高花支持，13p+ <br/>
+
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
 
 DRURY:  <br/>
