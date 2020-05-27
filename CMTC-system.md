@@ -27,9 +27,11 @@ Walsh 1 Diamond <br/>
 Jacoby: 1S-2NT-3C/3D/3H: singleton, 1S-2NT-3S: max hand (18+), 1S-2NT-3NT: median (16-18), 1S-2NT-4S: min hand, 1S-2NT-4C/4D/4H: 5 card suit <br/> 
 splinter <br/>
 [Mini-splinter](https://github.com/folksbridge21/system2/wiki/Mini-Splinter) <br/>
-reverse drury <br/>
+第三第四家开叫一高花后，应叫人用drury 2c来表示有限加叫的支持，开叫人叫回原花色是低限。 <br/>
+因此， 应叫人叫2d就是自然，方片， 1S-2H,也是自然。 <br/>
+
 reverse bergen <br/>
-[Jordan 2NT](htt
+[Jordan 2NT] （敌人加倍后2nt是对开叫高花的有限加叫） <br/>
 # 1NT Open
 Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
 低花转换：<br/>
