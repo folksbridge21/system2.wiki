@@ -68,7 +68,7 @@ DRURY:  <br/>
 * 德克萨斯转换和Jacoby Transfer:  <br/>
 >  德克萨斯转换 on over 3c <br/>
    >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
-   [高花Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
+   [高花Super Accept](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening-(%E4%B8%80%E6%97%A0%E5%B0%86%E5%BC%80%E5%8F%AB%E5%90%8E%E5%8F%8C%E9%AB%98%E8%8A%B1%E5%A6%82%E4%BD%95%E5%BA%94%E5%8F%AB%EF%BC%89) <br/>
 * 双高花的应叫<br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > 逼叫实力，5-4, 用smolen, 6-4, smolen 再转 1nt-2c-2d-3h-3nt-4h, 4H6S <br/>
