@@ -64,11 +64,11 @@ DRURY:  <br/>
 2.  1NT-2NT:5-5低花或者单套方片 <br/>
      >  1NT-2NT-3C，不喜欢方片 <br/>
      > 1NT-2NT-3D, 喜欢方片 <br/>
-* [高花Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 * 3C Puppet stayman, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 * 德克萨斯转换和Jacoby Transfer:  <br/>
 >  德克萨斯转换 on over 3c <br/>
 >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
+[高花Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 * 双高花的应叫<br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > 逼叫实力，5-4, 用smolen, 6-4, smolen 再转 1nt-2c-2d-3h-3nt-4h, 4H6S <br/>
