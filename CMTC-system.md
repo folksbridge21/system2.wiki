@@ -69,6 +69,7 @@ DRURY:  <br/>
 > 5-5 高花满贯兴趣，1nt-2c-2d-4c <br/>
 
 参考见链接[Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
+* Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上，
 
 [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
