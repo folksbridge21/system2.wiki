@@ -1,3 +1,7 @@
+* 开叫基本准则： 
+> 第一第二家开叫可以用20法则，就是大牌点加上两个最长套张数=20.但是需要有两个快速防守赢顿。<br/>
+第三第四家开叫可以用15发展，大牌点加黑桃长度>=15, 无局第三家可以开的很轻。原则上需要两快速防守赢顿（A， KQ）
+
 # ****One Minor Open****
 1C- 2+， 1D 4+<br/>
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
@@ -24,9 +28,6 @@ Walsh 1 Diamond <br/>
 
 
 # One Major Open <br/>
-
-第一第二家开叫可以用20法则，就是大牌点加上两个最长套张数=20.但是需要有两个快速防守赢顿。<br/>
-第三第四家开叫可以用15发展，大牌点加黑桃长度>=15, 无局第三家可以开的很轻。原则上需要两快速防守赢顿（A， KQ）
 
 我们用[Jacoby 2NT](https://github.com/folksbridge21/system2/wiki/Jacoby) 来表示13P+ 4张开叫高花平均/半均型的牌。<br/>
 我们用Reverse Bergen 表示4张开叫高花，低于12点的牌。<br/>
