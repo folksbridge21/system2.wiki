@@ -39,15 +39,7 @@ DRURY:  <br/>
 第三第四家开叫一高花后，应叫人用drury 2c来表示有限加叫的支持，开叫人叫回原花色是低限。 <br/>
 因此， 应叫人叫2d就是自然，方片， 1S-2H,也是自然。 <br/>
 
-[Jordan 2NT] （敌人加倍后2nt是对开叫高花的有限加叫） <br/>
-1M (x) 1NT: 对开叫高花的建设性加叫 <br/>
-参考链接： [response over dbl](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
-1H/S-(X)-2H/2S: 3 card support, <=8 pts <br/>
-1H/S-(X)-3D/3H: 4 card support, 8-10 pts <br/>
-1H/S-(x)-1NT: 3 card support, 8-10 pts <br/>
-1H/S-(X)-2NT: 3-4 card support, 11-12 pts <br/>
-1H/S-(X)-XX: indicate no major support, 9+ pts <br/>
-1H/S-(X)-2C/2D: natural, non-forcing, <10 pts <br/>
+对手插叫后见竞争部分和参考链接： [response over dbl](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
 
 
 # 1NT Open
