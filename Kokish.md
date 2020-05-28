@@ -7,7 +7,7 @@
 * 2C-2D-3NT: long minor suit with 9 winning tricks and 18 ish pts
 
 * bypassing the relay - transfer to 6+ broken suit, opener can reject transfer and bid his own suit (GF)
-* 2C-2D-2H-2NT: transfer to C
-* 2C-2D-2H-3C: transfer to D
-* 2C-2D-2H-3D: transfer to H
-* 2C-2D-2H-3H: transfer to S
+>  2C-2D-2H-2NT: transfer to C <br/>
+   2C-2D-2H-3C:  transfer to D  <br/>
+   2C-2D-2H-3D:  transfer to H  <br/>
+   2C-2D-2H-3H:  transfer to S  <br/>
