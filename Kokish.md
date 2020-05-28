@@ -6,7 +6,7 @@
 * 2C-2D-3H/3S: 4 card H/S with 5+D
 * 2C-2D-3NT: long minor suit with 9 winning tricks and 18 ish pts
 
-* bypassing the relay - transfer to 6+ broken suit, opener can reject transfer and bid his own suit (GF)
+* 应叫方越过2S接力，跳到下一级，转移到最近套 （bypassing the relay - transfer to 6+ broken suit） opener can reject transfer and bid his own suit (GF)
 >  2C-2D-2H-2NT: transfer to C <br/>
    2C-2D-2H-3C:  transfer to D  <br/>
    2C-2D-2H-3D:  transfer to H  <br/>
