@@ -59,11 +59,12 @@ DRURY:  <br/>
 * [高华Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 * 3C Puppet stayman, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 * 德克萨斯转换 注意敌人争叫后系统on over 2C, 德克萨斯转换 on over 3c<br/>
-* 双高花的应叫见链接[Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
+* 双高花的应叫<br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > 逼叫实力，5-4, 用smolen, 6-4, smolen 再转 1nt-2c-2d-3h-3nt-4h, 4H6S <br/>
 > 5-5 GF, 1nt-2c-2d-4d  <br/>
 > 5-5 高花，1nt-2c-2d-4c, 满贯兴趣 <br/>
+参考见链接[Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
 
 [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
