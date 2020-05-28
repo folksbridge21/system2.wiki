@@ -5,9 +5,11 @@
 # ****One Minor Open****
 1C- 2+， 1D 4+<br/>
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
-> 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt
+> 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
+
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
-> 逆叫我们用ingerman convention  to show weak hand <br/>
+> 逆叫我们用ingerbman convention  to show weak hand <br/>
+
 Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
@@ -44,6 +46,11 @@ DRURY:  <br/>
 
 对手插叫后见竞争部分和参考链接： [response over dbl](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
 
+[Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
+> 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
+
+[Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
+> 逆叫我们用ingerbman convention  to show weak hand <br/>
 # 1NT Open
 * Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
   2C 邀叫一定有一高花<br/>
