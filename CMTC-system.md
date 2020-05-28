@@ -12,7 +12,7 @@ Walsh 1 Diamond <br/>
 应叫人启动2NT问叫 （应叫人高花通常只有4张），答叫如下：<br/>
 
 1c-1M-2M-2NT: 记忆要点： 33433 <br/>
-3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
+> 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
 3D = 3 card, Minimum, shortness in the higher unbid suit <br/>
 3H = 4 card, Minimum <br/>
 3S = 3 card, Maximum, shortness in the lower unbid suit <br/>
