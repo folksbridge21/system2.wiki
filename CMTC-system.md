@@ -157,7 +157,7 @@ Maximal Overcall Double<br/>
 negative double to 4H<br/>
 supportive double to 2S <br/>
 responsive double to 3S<br/>
-# Signalling
+# Carding
 UDCA<br/>
 > 态度优先 <br/>
 有将首功长三长五，无将首攻长四。 有将攻A通常有K。无将攻A要求态度，攻K要求张数或者解封
