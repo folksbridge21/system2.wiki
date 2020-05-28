@@ -120,8 +120,11 @@ Maximal Overcall Double<br/>
 [Snapdragon Double](https://github.com/folksbridge21/system2/wiki/Snapdragon-Double)<br/>
 [Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
-Defense against forcing 1C and 2C: X = Majors; NT = minors<br/>
+
+## Defense against forcing 1C and 2C: <br/>
 against Precision: <br/>
+
+* X = Majors; NT = minors
 * (1C)-Dbl: H+S, at least 4-4 <br/>
 * (1C)-1D: single suited <br/>
 * (1C)-1H: H+minor <br/>
