@@ -1,4 +1,5 @@
-* Fast deny
+* Fast deny 直接叫3nt否认控制和另外一高花，扣叫表示有另外一高花。直接扣叫没止，走莱本后扣有止。
+
 * 1NT-(2S)-3NT: denies control in oppo suit (Fast deny)
 * 1NT-(2S)-2NT-3C-3NT: promise control in oppo suit (slow show)
 * 1NT-(2S)-2NT-3C: pass or correct with weak hand (weak hand)
