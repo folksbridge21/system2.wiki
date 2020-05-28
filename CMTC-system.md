@@ -1,5 +1,5 @@
 # ****One Minor Open****
-1C- 2+ <br/>
+1C- 2+， 1D 4+<br/>
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 Walsh 1 Diamond <br/>
