@@ -25,7 +25,9 @@
 * 1NT-(3D)-4H/4S: natural to play
 * 1NT-(3D)-X: show strength, take-out oriented
 
-## *  1NT-(3m/3M)-X: take-out
+*  1NT-(3m/3M)-X: take-out
+
+## * 对手干扰2c或者2d后：
 * 1NT-(P)-2C-(X)-2H/2S: 4 card in H/S with stopper in C
 * 1NT-(P)-2C-(X)-XX: good four card C, implying no 4 card major, to play, max hand 
 * 1NT-(P)-2C-(X)-2D: D suit with stopper in C
