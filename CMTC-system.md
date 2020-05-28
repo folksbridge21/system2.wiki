@@ -97,7 +97,7 @@ Puppet Stayman<br/>
 2C-(something)-X/XX: double negative <br/>
 
 # Slam Bidding
-RKC 14/30<br/>
+RKC 14/30  [RKC 答叫](https://github.com/folksbridge21/system2/wiki/RKC%E3%80%80%E6%BB%A1%E8%B4%AF%E7%AD%94%E5%8F%AB)<br/>
 [Minorwood](https://github.com/folksbridge21/system2/wiki/Minorwood)<br/>
 [Voidwood](https://github.com/folksbridge21/system2/wiki/Voidwood)<br/>
 [Pick a Slam](https://github.com/folksbridge21/system2/wiki/Pick-a-Slam)<br/>
