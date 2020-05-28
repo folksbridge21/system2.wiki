@@ -118,8 +118,7 @@ RKC 14/30  [RKC 答叫](https://github.com/folksbridge21/system2/wiki/RKC%E3%80%
 
 # Defensive Bidding
 
-对1NT的开叫我们使用woolsey争叫，注意单套牌一定要6张以上或者坚强五张套 （AKQ）。双套牌有局保证5-5。
-(https://github.com/folksbridge21/system2/wiki/Woolsey)<br/>
+对1NT的开叫我们使用[Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)争叫，注意单套牌一定要6张以上或者坚强五张套 （AKQ）。双套牌有局保证5-5。<br/>
 
 争叫一无将被对手惩罚，用Dont约定叫逃叫：<br/>
 > 1c(1NT) X ? 2C: single suit; 2D+M, 2H: H+S, 2S: S <br/>
