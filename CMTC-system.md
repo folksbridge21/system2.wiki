@@ -5,7 +5,7 @@
 # ****One Minor Open****
 1C- 2+， 1D 4+<br/>
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
-> 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
+> 1c-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
 
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 > 逆叫我们用ingerbman convention  to show weak hand <br/>
