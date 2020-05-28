@@ -1,5 +1,26 @@
-## Weak hand:<br/>
-With <7pts, bid suit below 2NT directly or use Lebensohl to transfer to 3C then correct. <br/>
+## 弱二阻击后的来本索尔:<br/>
+
+敌方阻击开叫2H后，搭档加倍，应叫的一般原则：<br/>
+(2H) X 2S： Weak,低于8点  <br/>
+(2H) X 3S：  邀叫，9-11 <br/>
+(2H) X 3H： 问止张，否认有高花 <br/>
+(2H) X 3NT：没有另外高花，有止张  <br/>
+(2H）X 2NT 3C 3H:有另外高花，但是没止张 <br/>
+(2H）X 2NT 3C 3NT:有另外高花，有止张 <br/>
+
+敌方阻击开叫2S后，搭档加倍，应叫的一般原则：<br/>
+(2S) X 2NT 3C 3H： Weak,低于8点  <br/>
+(2S) X 3H：  邀叫，9-11 <br/>SSH
+(2S) X 3S：S 问止张，否认有高花 <br/>
+(2S) X 3NT：没有另外高花，有止张  <br/>HS
+(2S）X 2NT 3C 3S:有另外高花，但是没止张 <br/>
+(2S）X 2NT 3C 3NT:有另外高花，有止张 <br/>
+
+直接叫3NT表示有止张，**这点和1NT后被干扰后的莱本索尔叫法不同**。但是其他含义都是一样的。<br/>
+直接扣和直接叫3NT都否认了另外一高花。
+
+
+2NT directly or use Lebensohl to transfer to 3C then correct. <br/>
 Doubler can deny 3C relay with good hand. <br/>
 
 ## Invitational hand:
