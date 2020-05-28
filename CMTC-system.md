@@ -66,8 +66,7 @@ DRURY:  <br/>
 
 [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
-Jacobe transfer<br/>
- 
+
 * 注意敌人争叫后系统on over 2C and X
 
 # Weak Two open
