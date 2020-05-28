@@ -5,7 +5,9 @@
 # ****One Minor Open****
 1C- 2+， 1D 4+<br/>
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
+> 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
+> 逆叫我们用ingerman convention  to show weak hand <br/>
 Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
