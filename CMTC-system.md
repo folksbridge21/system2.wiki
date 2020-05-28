@@ -51,7 +51,7 @@ DRURY:  <br/>
 2.  1NT-2NT:5-5低花或者单套方片 <br/>
      >  1NT-2NT-3C，不喜欢方片 <br/>
      > 1NT-2NT-3D, 喜欢方片 <br/>
-* [高华Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
+* [高花Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 * 3C Puppet stayman, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 * 德克萨斯转换和Jacoby Transfer:   德克萨斯转换 on over 3c<br/>
 * 双高花的应叫<br/>
