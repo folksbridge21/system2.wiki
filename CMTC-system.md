@@ -51,6 +51,11 @@ DRURY:  <br/>
 
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 > 逆叫我们用ingerbman convention  to show weak hand <br/>
+
+[XYZ](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
+> 1H-1S-1NT-2C/2D
+
+
 # 1NT Open
 * Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
   2C 邀叫一定有一高花<br/>
