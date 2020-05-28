@@ -1,1 +1,3 @@
-Welcome to the system2 wiki!
+[2020 CMTC 叫牌系统](https://github.com/folksbridge21/system2/wiki/CMTC-system)
+
+
