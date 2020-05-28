@@ -41,16 +41,16 @@ DRURY:  <br/>
 
 对手插叫后见竞争部分和参考链接： [response over dbl](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
 
-
 # 1NT Open
 * Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
+  2C 邀叫一定有一高花<br/>
 * 低花转换：<br/>
 1. 1NT-2S：Range asking  <br/>
-     * 1nt-2S-2NT, 低限；<br/>
-     * 1NT-2S-3C , 高限  <br/>
+     > 1nt-2S-2NT, 低限；<br/>
+     > 1NT-2S-3C , 高限  <br/>
 2.  1NT-2NT:5-5低花或者单套方片 <br/>
-     * 1NT-2NT-3C，不喜欢方片 <br/>
-     * 1NT-2NT-3D, 喜欢方片 <br/>
+     >  1NT-2NT-3C，不喜欢方片 <br/>
+     > 1NT-2NT-3D, 喜欢方片 <br/>
 * [高华Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
 * 3C Puppet stayman, 3D 5-5 minors, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 * 德克萨斯转换 注意敌人争叫后系统on over 2C, 德克萨斯转换 on over 3c<br/>
