@@ -121,8 +121,6 @@ RKC 14/30  [RKC 答叫](https://github.com/folksbridge21/system2/wiki/RKC%E3%80%
 > 1c(1NT) X ? 2C: single suit; 2D+M, 2H: H+S, 2S: S <br/>
 Mix raise exists in defense bidding: 1c (1s) (p) 3H, spade and 8-10 P <br/>
 
-[对手加倍搭档开叫后的叫牌](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double)
-
 [Unusual vs. unusual inc. Michaels](https://github.com/folksbridge21/system2/wiki/Unusual-vs.-unusual-inc.-Michaels) <br/>
 [Leaping-Michaels](https://github.com/folksbridge21/system2/wiki/Leaping-Michaels) <br/>
 [Lebensohl after Weak two](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-weak-two)<br/>
@@ -149,6 +147,7 @@ against Precision: <br/>
 我们开叫后对手插叫1NT, 我们用CAPP来继续叫牌（仅对低花开叫）<br/>
 > 1C (1NT) 2C; 2c 是单套牌， 2d是双高花，加倍是惩罚 <br/>
 
+[对手加倍搭档开叫后的叫牌](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double)
 
 negative double to 4H<br/>
 supportive double to 2S <br/>
