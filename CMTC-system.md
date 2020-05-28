@@ -86,6 +86,7 @@ Puppet Stayman<br/>
 
 
 # 2C Open
+开叫2c可以是18个半赢顿的长套牌，也可以是22点以上的均型牌。点力不够开叫2c的条件是：有三个A或者快速输顿<=2,也就是快速赢顿要大于快速输顿。<br/>
 2C-2H/2S: suit with at least 2 honors <br/>
 2C-2D: waiting <br/>
 2C-2D-2S-3C: double negative <br/>
