@@ -111,7 +111,7 @@ RKC 14/30  [RKC 答叫](https://github.com/folksbridge21/system2/wiki/RKC%E3%80%
 [Voluntary Bid of 5 of a Major](https://github.com/folksbridge21/system2/wiki/Voluntary-Bid-of-5-of-a-Major)<br/>
 
 
-# Gampling 3NT
+# Gambling 3NT
 4C pass or correct, 4D ask short, 4NT ask side Q <br/>
 
 
@@ -132,8 +132,7 @@ Maximal Overcall Double<br/>
 [Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)<br/>
 [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 
-## Defense against forcing 1C and 2C: <br/>
-against Precision: <br/>
+## Defense against Precision 1C: <br/>
 
 * X = Majors; NT = minors
 * (1C)-Dbl: H+S, at least 4-4 <br/>
@@ -142,7 +141,7 @@ against Precision: <br/>
 * (1C)-1S: S+minor <br/>
 * (1C)-1NT: C+D <br/>
 
-# Compete Bidding
+# Competitive Bidding
 对高花的4张支持，我们用mix raise, 3M-1， 跳叫。表示建设性加叫的实力<br/>
 > (1C)-1S-(P)-2S: 3 card support, 6-10 pts <br/>
 > (1C)-1S-(P)-3H: 4 card support, 8-10 pts： mix raise <br/>
@@ -160,6 +159,8 @@ supportive double to 2S <br/>
 responsive double to 3S<br/>
 # Signalling
 UDCA<br/>
+> 态度优先 <br/>
+有将首功长三长五，无将首攻长四。 有将攻A通常有K。无将攻A要求态度，攻K要求张数或者解封
 
 
 # Discussion Points
