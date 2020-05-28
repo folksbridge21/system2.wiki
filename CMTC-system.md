@@ -100,8 +100,7 @@ Puppet Stayman<br/>
 RKC 14/30  [RKC 答叫](https://github.com/folksbridge21/system2/wiki/RKC%E3%80%80%E6%BB%A1%E8%B4%AF%E7%AD%94%E5%8F%AB)<br/>
 [Minorwood](https://github.com/folksbridge21/system2/wiki/Minorwood)<br/>
 
-***
-我们规定如果开叫人或者应叫人上限不清楚的情况下，任何一方自愿叫回四阶同意的低花，就是minorwood启动，搭档要开始回答。就是我们不打4D邀叫。 <br/>
+> 我们规定如果开叫人或者应叫人上限不清楚的情况下，任何一方自愿叫回四阶同意的低花，就是minorwood启动，搭档要开始回答。就是我们不打4D邀叫。 <br/>
 [
 [Voidwood](https://github.com/folksbridge21/system2/wiki/Voidwood)<br/>
 [Pick a Slam](https://github.com/folksbridge21/system2/wiki/Pick-a-Slam)<br/>
