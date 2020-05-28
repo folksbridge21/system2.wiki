@@ -1,6 +1,3 @@
-### XYZ is on for passed hand
-### XYZ is on after opp's takeout X
-### XYZ is off after opp's overcall
 
 ### XYZ Convention: 
 1C 1H 1S/1NT or 1C 1D 1H/1S/1NT:
@@ -14,6 +11,11 @@
   > like : 1D 1S 1NT 3C/3D/3H
 * 1C-1S-1NT-2H: 5S4H GF <BR/>
 * 1C-1H-1NT-2S? (n/a) <BR/>
+
+ XYZ is on for passed hand <BR/>
+ XYZ is on after opp's takeout X <BR/>
+ XYZ is off after opp's overcall <BR/>
+
 
 ### Reverse Flannery: 
    开叫人低花开叫后，应叫人的2H/2S表示45/55/46/56的双高花<BR/>
