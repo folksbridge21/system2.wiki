@@ -9,6 +9,7 @@
 
 [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 > 逆叫我们用ingerbman convention  to show weak hand <br/>
+1C-1H-2D-2NT: relay to 3c
 
 Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
@@ -48,9 +49,6 @@ DRURY:  <br/>
 
 [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 > 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
-
-[Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
-> 逆叫我们用ingerbman convention  to show weak hand <br/>
 
 [XYZ](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 > 1H-1S-1NT-2C/2D
