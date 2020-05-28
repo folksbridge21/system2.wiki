@@ -12,6 +12,8 @@
 > 打XYZ, 所有邀叫都走2C, 逼叫可以用各种手段
   应叫人不使用XYZ,跳叫新花都是5-5套, GF <BR/>
   > like : 1D 1S 1NT 3C/3D/3H
+* 1C-1S-1NT-2H: 5S4H GF <BR/>
+* 1C-1H-1NT-2S? (n/a) <BR/>
 
 ### Reverse Flannery: 
    开叫人低花开叫后，应叫人的2H/2S表示45/55/46/56的双高花<BR/>
@@ -26,8 +28,8 @@
 * 1m-2H/S-2NT-3H/S: extra length in the bid major (5-5, 6-4, etc...)
 * 1m-2H/S-2NT-3NT: max hand, 5-4-2-2
 * 1m-2H/S-2NT-4H: 6-5 or longer in major
-* 1C-1H-1NT-2S? (n/a)
-* 1C-1S-1NT-2H: 5S4H GF
+
+
 
 Scenario Analysis:
 | Responder Hand Strength  | Major Length | First Response |
