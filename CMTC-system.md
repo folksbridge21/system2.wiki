@@ -56,7 +56,7 @@ Walsh 1 Diamond <br/>
 * 高花game try <br/>
 > 1M-2M-2NT: 2NT is a game try, 请求搭档进一步描述牌型，应叫方三阶新花是短套（1张或双张），8-9点，4阶新花是5张套，接受邀局。<br/>
 > 1M-2M-3阶新花，也是邀局，希望搭档在新花上有帮张（大牌或者短套）就进局。<br/>
-> 1M-2M-3M, 阻击性叫牌，不是逼局。<br/>
+> 1M-2M-3M, 阻击性叫牌，不是邀局。<br/>
 
 # 1NT Open
 * Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
