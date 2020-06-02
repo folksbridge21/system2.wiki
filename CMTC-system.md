@@ -35,9 +35,6 @@
 4M = 4 card, Maximum)<br/>
 
 * 1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
-* we play  **🤞Criss Cross Raise** for minor open <br/>
-> 1D 3C: D 4+, 9-11 invit raise for D <br/>
-> 1C 2D: C 5+, 9-11, invit raise for club <br/>invit
 
 
 
