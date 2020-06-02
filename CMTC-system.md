@@ -12,6 +12,8 @@
 1C-1H-2D-2NT: relay to 3c
 
 * Walsh 1 Diamond <br/>
+> 弱牌，5张方片4张高花，skip 1D应叫。<br/>
+
 * [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 * [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 > 1c-2c, 1D-2D, 逼局，12点以上<br/>
