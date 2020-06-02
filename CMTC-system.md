@@ -12,9 +12,15 @@
 1C-1H-2D-2NT: relay to 3c
 
 * Walsh 1 Diamond <br/>
-[XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
-[Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
-[Response over takeout X](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
+* [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
+* [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
+> 1c-2c, 1D-2D, 逼局，12点以上<br/>
+
+* we play  **🤞Criss Cross Raise** for minor open <br/>
+> 1D 3C: D 4+, 9-11 invit raise for D <br/>
+> 1C 2D: C 5+, 9-11, invit raise for club <br/>
+
+* [Response over takeout X](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
 
 * 对应叫人的高花应叫三张支持，开叫人拿5-4-3-1不能自然的表示另外四张套时可以加叫应叫人的高花：
 1m 1H/1S 2H/2S <br/>
@@ -29,7 +35,6 @@
 4M = 4 card, Maximum)<br/>
 
 * 1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
-* 低花反加叫： 1c-2c, 1D-2D, 逼局，12点以上 [inverted minor](https://github.com/folksbridge21/system2/wiki/Inverted-Minors)
 * we play  **🤞Criss Cross Raise** for minor open <br/>
 > 1D 3C: D 4+, 9-11 invit raise for D <br/>
 > 1C 2D: C 5+, 9-11, invit raise for club <br/>invit
