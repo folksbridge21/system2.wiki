@@ -29,7 +29,7 @@
 4M = 4 card, Maximum)<br/>
 
 * 1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
-* we play **cissors cross** for minor open <br/>
+* we play ### **cissors cross** for minor open <br/>
 > 1D 3C: D 4+, 8-10 constructive raise for D <br/>
 > 1C 2D: C 5+, 8-10, constructive raise for club <br/>
 
