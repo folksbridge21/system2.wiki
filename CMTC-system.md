@@ -93,8 +93,9 @@ new suit: one round forcing<br/>
 # 2NT open
 * Puppet Stayman<br/>
 * 3S: minor stayman, 3NT natural<br/>
-* 2NT-3D, 转移，不叫转移套H，叫3S/3NT/4m, 都是超级接受，应叫人弱牌可以叫4d再次转移，有满贯兴趣也可以叫新花。<br/>
-* 2NT-3H：同上。
+* 2NT-3D, 转移，不叫转移套H，叫3S/4m,短套，3NT， 3-4-3-3 都是超级接受，应叫人弱牌可以叫4d再次转移，有满贯兴趣也可以叫新花。<br/>
+* 2NT-3H：同上。<br/>
+> 注意搭档可能是0-4点的弱牌。
 
 
 
