@@ -3,20 +3,20 @@
 第三第四家开叫可以用15法则，大牌点加黑桃长度>=15, 无局第三家可以开的很轻。原则上需要两快速防守赢顿（A， KQ）
 
 # ****One Minor Open****
-1C- 2+， 1D 4+<br/>
+* 1C- 2+， 1D 4+<br/>
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 > 1c-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
 
-[Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
+* [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 > 逆叫我们用ingerbman convention  to show weak hand <br/>
 1C-1H-2D-2NT: relay to 3c
 
-Walsh 1 Diamond <br/>
+* Walsh 1 Diamond <br/>
 [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 [Response over takeout X](https://github.com/folksbridge21/system2/wiki/Response-Over-Opp's-takeout-double) <br/>
 
-对应叫人的高花应叫三张支持，开叫人拿5-4-3-1不能自然的表示另外四张套时可以加叫应叫人的高花：
+* 对应叫人的高花应叫三张支持，开叫人拿5-4-3-1不能自然的表示另外四张套时可以加叫应叫人的高花：
 1m 1H/1S 2H/2S <br/>
 应叫人启动2NT问叫 （应叫人高花通常只有4张），答叫如下：<br/>
 
@@ -28,8 +28,8 @@ Walsh 1 Diamond <br/>
 3N = 3 card, Maximum, shortness in the higher unbid suit <br/>
 4M = 4 card, Maximum)<br/>
 
-1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
-* we play cissors cross for minor open <br/>
+* 1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
+* we play **cissors cross** for minor open <br/>
 > 1D 3C: D 4+, 8-10 constructive raise for D <br/>
 > 1C 2D: C 5+, 8-10, constructive raise for club <br/>
 
