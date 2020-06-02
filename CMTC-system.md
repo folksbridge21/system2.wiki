@@ -29,7 +29,7 @@
 4M = 4 card, Maximum)<br/>
 
 * 1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
-* 低花反加叫： 1c-2c, 1D-2D, 逼局，12点以上
+* 低花反加叫： 1c-2c, 1D-2D, 逼局，12点以上 [inverted minor](https://github.com/folksbridge21/system2/wiki/Inverted-Minors)
 * we play  **🤞Criss Cross Raise** for minor open <br/>
 > 1D 3C: D 4+, 9-11 invit raise for D <br/>
 > 1C 2D: C 5+, 9-11, invit raise for club <br/>invit
