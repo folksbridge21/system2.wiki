@@ -9,7 +9,7 @@
 
 * [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
 > 逆叫我们用ingerbman convention  to show weak hand <br/>
-1C-1H-2D-2NT: relay to 3c
+1C-1H-2D-2NT: relay to 3c，开叫方好牌可以拒绝Relay<br/>
 
 * Walsh 1 Diamond <br/>
 > 弱牌，5张方片4张高花，skip 1D应叫。<br/>
