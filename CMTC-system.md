@@ -26,15 +26,15 @@
 
 * 对应叫人的高花应叫三张支持，开叫人拿5-4-3-1不能自然的表示另外四张套时可以加叫应叫人的高花：
 1m 1H/1S 2H/2S <br/>
-应叫人启动2NT问叫 （应叫人高花通常只有4张），答叫如下：<br/>
+应叫人如果拿10点邀叫实力的牌，可以启动2NT问叫 （应叫人高花通常只有4张），答叫如下：<br/>
 
 > 1c-1M-2M-2NT: 记忆要点： 33433 <br/>
-> 3C = 3 card, Minimum, shortness in the lower unbid suit <br/>
+> 3C = 3 card, Minimum (11 to bad 13), shortness in the lower unbid suit <br/>
 3D = 3 card, Minimum, shortness in the higher unbid suit <br/>
 3H = 4 card, Minimum <br/>
 3S = 3 card, Maximum, shortness in the lower unbid suit <br/>
 3N = 3 card, Maximum, shortness in the higher unbid suit <br/>
-4M = 4 card, Maximum)<br/>
+4M = 4 card, Maximum (good 13p+ and 14p+, can count shape)<br/>
 
 * 1D-1M-3C: artificial GF， 16p+， 通常19P+， 6-4套可以16p+ <br/>
 * 1m-1H-1S, 开叫人有4张黑桃，在应叫人叫1H后，要描述，可以是均型 <br/>
