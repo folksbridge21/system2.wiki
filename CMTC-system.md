@@ -17,7 +17,7 @@
 * [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
 * [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 > 1c-2c, 1D-2D, 逼局，12点以上<br/>
-> pass hand, inverter minor still on, forcing one rd, not gf, so 1c-2c, 1d-2d, forcing one rd, dont need to play criss cross raise
+> pass hand, inverter minor still on, forcing one rd, not gf, so 1c-2c, 1d-2d, dont need to play criss cross raise for invit
 
 * we play  **🤞Criss Cross Raise** for minor open  ( unpassed hand)<br/>
 > 1D 3C: D 4+, 9-11 invit raise for D <br/>
