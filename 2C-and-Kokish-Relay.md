@@ -1,6 +1,6 @@
 * 2C-2D-2H-2S-2NT: 25-26, puppet stayman and transfer and all system are still ON even though declarer will not be changed
 * 2C-2D-2H-2S-3C/3D: 4C+5H/4D+5H
-* 2C-2D-2H-2S-3H/3S: H/S single suit
+* 2C-2D-2H-2S-3H/3S: H/S single suit，红心单套
 
 * 2C-2D-2S-2N-3C/3D: S+C/D
 * 2C-2D-3H/3S: 4 card H/S with 5+D
