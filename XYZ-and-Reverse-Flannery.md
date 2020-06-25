@@ -10,7 +10,7 @@
   应叫人不使用XYZ,跳叫新花都是5-5套, GF <BR/>
   > like : 1D 1S 1NT 3C/3D/3H
 * 1C-1S-1NT-2H: 5S4H GF <BR/>
-* 1C-1H-1NT-2S? (n/a) <BR/>
+* 1C-1H/1S-1NT-2C-2D-3nt; 搭档没用2D check back, 表示5322，5张高花的平均逼局牌型，开叫人可以选择高花或者无将 <BR/>
 
  XYZ is on for passed hand <BR/>
  XYZ is on after opp's takeout X <BR/>
