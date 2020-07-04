@@ -12,15 +12,26 @@
 * 德克萨斯转换和Jacoby Transfer:  <br/>
 >  德克萨斯转换 on over 3c <br/>
    >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
-   [高花Super Accept](https://github.com/folksbridge21/system2/wiki/Super-Accept-after-1NT-Transfer) <br/>
+* Super Accept - Using 1NT-2D transfer to H as an example: <br/>
+  * 2S/3C/3D: max hand with 4 card H, doubleton in bid suit <br/>
+  * 2NT: max hand with 3 card H with at least two honors <br/>
+  * 3H: 15 to bad 16 pts with 4 card H
 * 双高花的应叫<br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > 逼叫实力，5-4, 用smolen, 6-4, smolen 再转 1nt-2c-2d-3h-3nt-4h, 4H6S <br/>
 > 5-5 Major forcing, 1nt-2c-2d-4d , or 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
 > 5-5 Major slam interest, 1nt-2c-2d-4c
 
+一无将开叫后双高花如何应叫<br/>
+| Major Length  | Inv | GF |
+| ------------- | ------------- | ------------- |
+| 4H4S | 1NT-2C-2D-2NT | 1NT-2C-2D-3NT
+| 4H5S | 1NT-2C-2D-2S*  | 1NT-2C-2D-3H
+| 5H4S | 1NT-2C-2D-2H*  | 1NT-2C-2D-3S
+| 5H5S | 1NT-2D-2H-2S  | 1NT-2H-2S-3H|
 
-参考见链接[Majors scenario analysis (including Smolen)](https://github.com/folksbridge21/system2/wiki/Majors-Scenario-Analysis-after-1NT-Opening)<br/>
+*Note: we play garbage stayman only under 4-4-4-1 situation
+
 * [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 * [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 
