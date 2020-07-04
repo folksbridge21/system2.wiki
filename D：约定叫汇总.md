@@ -1,7 +1,8 @@
 ## 约定叫 <br>
 
 [[Ingberman]]<br/>
-[[XYZ and Reverse Flannery]]<br/>
+[[XYZ]]<br/>
+[[Reverse Flannery]]<br/>
 [[Inverted Minors]]<br/>
 [[Jacoby 2NT]]<br/>
 [[Mini Splinter]]<br/>
