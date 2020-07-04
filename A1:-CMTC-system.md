@@ -118,7 +118,7 @@ new suit: one round forcing<br/>
 2C-2D-2S-3C: double negative <br/>
 2C-2D-3C-3D: double negative, 2C-2D-3C-3D-3H/3S: forcing one round (new suit), responder pick one suit <br/>
 > double negative : <=2Q， 不能有A/K <br/>
-[Kokish](https://github.com/folksbridge21/system2/wiki/2C-and-Kokish-Relay) <br/>
+[kokish](https://github.com/folksbridge21/system2/wiki/B5%EF%BC%9A2C%E5%BC%BA%E5%BC%80%E5%8F%AB%E5%90%8E%E7%9A%84%E5%8F%AB%E7%89%8C#kokish) <br/>
 2C-(something)-pass: GF <br/>
 2C-(something)-X/XX: double negative <br/>
 
