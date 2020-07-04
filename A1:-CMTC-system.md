@@ -7,14 +7,15 @@
  [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 > 1c-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
 
-* [Ingerbman](https://github.com/folksbridge21/system2/wiki/Ingberman)<br/>
+* [[Ingberman]]<br/>
 > 逆叫我们用ingerbman convention  to show weak hand <br/>
 1C-1H-2D-2NT: relay to 3c，开叫方好牌可以拒绝Relay<br/>
 
 * Walsh 1 Diamond <br/>
 > 弱牌，5张方片4张高花，skip 1D应叫。<br/>
 
-* [XYZ and Reverse Flannery](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
+* [[XYZ]]<br/>
+* [[Reverse Flannery]]<br/>
 * [Inverted Minors](https://github.com/folksbridge21/system2/wiki/Inverted-Minors) <br/>
 > 1c-2c, 1D-2D, 逼局，12点以上<br/>
 > pass hand, inverter minor still on, forcing one rd, not gf, so 1c-2c, 1d-2d, dont need to play criss cross raise for invit
@@ -61,7 +62,7 @@
 * [Wolff Signoff](https://github.com/folksbridge21/system2/wiki/Wolff-Signoff)<br/>
 > 1h-1s 2nt 3c; pass or correct, responder also can pass 2nt <br/>
 
-* [XYZ](https://github.com/folksbridge21/system2/wiki/XYZ-and-Reverse-Flannery)<br/>
+* [[XYZ]]<br/>
 > 1H-1S-1NT-2C/2D
 
 * 高花game try <br/>
