@@ -1,8 +1,6 @@
 * 开叫基本准则： 
 > 第一第二家开叫可以用20法则，就是大牌点加上两个最长套张数=20.但是需要有两个快速防守赢顿。13点一定要开叫，12点无A要减点，如果全是QJ的点，均型，不开，11点如果没有牌型和高花，均型牌，不开。<br/>
 第三第四家开叫可以用15法则，大牌点加黑桃长度>=15, 无局第三家可以开的很轻。原则上需要两快速防守赢顿（A， KQ）`
-* 低花开叫 [低花开叫约定](https://github.com/folksbridge21/system2/wiki/CMTC-system#one-minor-open)<br>
-* 高花开叫[高花开叫约定](https://github.com/folksbridge21/system2/wiki/CMTC-system#one-major-open-)
 
 # ****One Minor Open****
 * 1C- 2+， 1D 4+<br/>
