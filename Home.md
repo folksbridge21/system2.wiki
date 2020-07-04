@@ -6,7 +6,7 @@
 
 [Balancing](http://www.acblunit390.org/Simon/bobbal.htm)
 
-## Serious 3NT  
+[Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)  
 A Contract Bridge bidding convention. Used in a Game Forcing auction where a Major suit is agreed.  
 1S–2C if using 2/1 Game Forcing  
 2S–3S (Agreeing spades)  
