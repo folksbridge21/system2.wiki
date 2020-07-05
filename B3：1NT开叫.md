@@ -32,6 +32,8 @@
 
 *Note: we play garbage stayman only under 4-4-4-1 situation
 
+* 1NT-2D-2H-4NT； quantitative, invit for slam (6h or 6nt), can stop in 4nt
+
 * [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 * [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 
