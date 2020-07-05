@@ -14,7 +14,6 @@
 [[Voidwood]]<br/>
 [[Pick a Slam]]<br/>
 [[Voluntary Bid of 5 of a Major]]<br/>
-[[Woolsey]]<br/>
 [[Unusual vs. unusual inc. Michaels]]<br/>
 [[Leaping-Michaels]]<br/>
 [[Lebensohl after Weak two]]<br/>
