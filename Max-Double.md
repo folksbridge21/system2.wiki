@@ -7,6 +7,7 @@ bid 3NT or evenLeave in the double.
 * If your hand is not worth inviting to game, you simply raised your suit for competition.
 
 * If opponents do not bid the maximum suit, bidding the side suit available constitutes a general game try. For Instance:
+
 1S - (X) - 2S - (3C); ?
 
 X Penalty
