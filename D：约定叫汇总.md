@@ -22,5 +22,6 @@
 [Lead-Directing Double](http://kwbridge.com/leaddbl.htm)<br/>
 [Lead-Directing Penalty Double](http://kwbridge.com/leaddbl2.htm)<br/>
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)  
-[Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)
+[Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)<br/>
+[smith echo](https://github.com/folksbridge21/system2/wiki/Smith-Echo)
 
