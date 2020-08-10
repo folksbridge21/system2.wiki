@@ -18,8 +18,8 @@ Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.
 
 This is our version of this defense, originally published by Kit Woolsey in Bridge Today.\
 Initial Actions\
-Double = usually a 5-card minor and a 4-card major\
->  2C- Asking minor, 2D Asking major\ <br/>
+Double = usually a 5-card minor and a 4-card major
+>  2C- Asking minor, 2D Asking major <br/>
 
 2C: = majors, 2D: asks for preference\
 2D: = one of the majors\
@@ -42,11 +42,11 @@ Single-suited minor hands often start with double, hoping to be able to play at 
 2C: = pass or correct After 2D:, 2H: is pass or correct\
 2D: = what's your major? (NB: NOT forcing)\
 2H,2S: = natural, to play\
-2NT = artificial, please describe\
+2NT = artificial, please describe minor
 > 3C: = min clubs\
 > 3D: = min diamonds\
 > 3H: = max clubs\
-> 3S: = max diamonds<br/>
+> 3S: = max diamonds\
 
 
 3C:,3D: = to play\
@@ -58,7 +58,7 @@ If they interfere after double:
 
 > 2NT = pick your minor\
 > all else natural (no way to find major)\
-> double suggests defending\ <BR》
+> double suggests defending\ 
 
 * **Responses to 2C:**
 
@@ -88,14 +88,14 @@ If they interfere after 2c:
 > 3D: min, spade suit <br>
 > 3H: Max, Heart <br>
 > 3S: Max, Spade <br>
-> after 2NT, 4M by responder is to play\<br>
+> after 2NT, 4M by responder is to play<br>
 
 3C:,3D: = to play\
 3H: = pass or correct, blocking\
 3S: = pass or correct\
 3N = to play\
 4x = Namyats\
-If they interfere after 2d:\
+If they interfere after 2d:
 > 2NT = bid your major\
 > double = penalties\
 > All else natural\<br>
@@ -103,7 +103,7 @@ If they interfere after 2d:\
 * **Responses to 2M:**
 
 2S: = to play\
-2NT = artificial game try, see below\
+2NT = artificial game try, see below
 > 3C: = min, clubs\
 > 3D: = min, diamonds\
 > 3H: = max, clubs\
@@ -116,10 +116,10 @@ If they interfere after 2d:\
 3OM = natural, preemptive\
 3N = to play\
 4x = Namyats\
-If they interfere after 2M (including double):\
-2NT = bid your minor\
-3C: = natural\
-All else natural\
+If they interfere after 2M (including double):
+> 2NT = bid your minor\
+> 3C: = natural\
+> All else natural\
 
 If they double an artificial bid, unsolicited bids are interest in playing the suit bid. Pass is to play the artificial suit; redouble is no opinion.
 
