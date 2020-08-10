@@ -60,7 +60,8 @@ If they interfere after double:
 > all else natural (no way to find major)\
 > double suggests defending\ <BR》
 
-* **Responses to 2C::\**
+* **Responses to 2C:**
+
 2D: = you pick\
 2M = significant preference; xxx KQ bids 2D:\
 2NT = artificial game try\
@@ -75,7 +76,8 @@ If they interfere after double:
 If they interfere after 2c:
 > Everything is natural, including double\ <br>
 
-* **Responses to 2D:\**
+* **Responses to 2D:**
+
 2H: = normal\
 2S: = heart fit, forcing to 3H:\
 2NT = artificial game try\
@@ -92,7 +94,8 @@ If they interfere after 2d:\
 > double = penalties\
 > All else natural\<br>
 
-* **Responses to 2M:\**
+* **Responses to 2M:**
+
 2S: = to play\
 2NT = artificial game try, see below\
 > 3C: = min, clubs\
