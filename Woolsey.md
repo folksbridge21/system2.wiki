@@ -74,12 +74,13 @@ Responses to 2C::\
 If they interfere after 2c:
 Everything is natural, including double\
 
-Responses to 2D:
+Responses to 2D:\
 2H: = normal\
 2S: = heart fit, forcing to 3H:\
 2NT = artificial game try\
-3C: = min, hearts, etc.\
-...after 2NT, 4M by responder is to play\
+> 3C: = min, hearts, etc.\
+> after 2NT, 4M by responder is to play\<br>
+
 3C:,3D: = to play\
 3H: = pass or correct, blocking\
 3S: = pass or correct\
