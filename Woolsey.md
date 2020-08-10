@@ -1,7 +1,7 @@
 Double  	
 * Penalty (against a weak 1NT).
 * A 4-card major with a longer minor (against strong NT) <br/>
-   2C- Asking minor, 2D Asking major
+   2C- Asking minor, 2D Asking major<br/>
 
 
 2C 	At least 5-4 or 4-5 in hearts and spades. <br/>
