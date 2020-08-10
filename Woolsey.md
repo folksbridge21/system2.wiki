@@ -1,7 +1,7 @@
 Double  	
 * Penalty (against a weak 1NT).
 * A 4-card major with a longer minor (against strong NT) <br/>
-   2C- Asking monir, 2D Asking major
+   2C- Asking minor, 2D Asking major
 
 
 2C 	At least 5-4 or 4-5 in hearts and spades. <br/>
@@ -14,7 +14,7 @@ Double
 (1NT)-2D， 单套高花 <br/>
 > (1NT)-2D-（P）-2S: 争叫人搭档的2S表明我至少有3-4张红心，能承受在三阶打红心定约，搭档你要是黑桃，你可以pass, 你要是红桃好牌你可以进局。<br/>
  
-Woolsey Defense to 1NT Openings
+Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.org/system/woolsey.html)
 
 This is our version of this defense, originally published by Kit Woolsey in Bridge Today.\
 Initial Actions\
