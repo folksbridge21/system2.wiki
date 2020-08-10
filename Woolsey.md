@@ -65,8 +65,10 @@ If they interfere after double:
 2D: = you pick\
 2M = significant preference; xxx KQ bids 2D:\
 2NT = artificial game try\
-> 3C: = min, better hearts, etc.\ <br>
-> 3D: min, better spade
+> 3C: = min, hearts better then spade <br> 
+> 3D: min, spade better then heart <br>
+> 3H: Max, heart better<br>
+> 3S: Max, Spade better<br>
 
 3C: = natural preemptive\
 3D: = natural preemptive\
@@ -82,7 +84,10 @@ If they interfere after 2c:
 2H: = normal\
 2S: = heart fit, forcing to 3H:\
 2NT = artificial game try\
-> 3C: = min, hearts, etc.\
+> 3C: = min, hearts, etc.<br>
+> 3D: min, spade suit <br>
+> 3H: Max, Heart <br>
+> 3S: Max, Spade <br>
 > after 2NT, 4M by responder is to play\<br>
 
 3C:,3D: = to play\
