@@ -37,11 +37,11 @@ Good 4441 hands with a stiff minor can start with 2C:.\
 
 Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.
 
-Responses to Double:
+* **Responses to Double:**
 
 2C: = pass or correct After 2D:, 2H: is pass or correct\
 2D: = what's your major? (NB: NOT forcing)\
-2H:,2S: = natural, to play\
+2H,2S: = natural, to play\
 2NT = artificial, please describe\
 > 3C: = min clubs\
 > 3D: = min diamonds\
@@ -56,15 +56,16 @@ Responses to Double:
 
 If they interfere after double:
 
-2NT = pick your minor\
-all else natural (no way to find major)\
-double suggests defending\
+> 2NT = pick your minor\
+> all else natural (no way to find major)\
+> double suggests defending\ <BR》
 
-Responses to 2C::\
+* **Responses to 2C::\**
 2D: = you pick\
 2M = significant preference; xxx KQ bids 2D:\
 2NT = artificial game try\
-3C: = min, better hearts, etc.\
+> 3C: = min, better hearts, etc.\ <br>
+
 3C: = natural preemptive\
 3D: = natural preemptive\
 3M = natural blocking, not invitational, 5-card suit\
@@ -72,9 +73,9 @@ Responses to 2C::\
 4x = Namyats
 
 If they interfere after 2c:
-Everything is natural, including double\
+> Everything is natural, including double\ <br>
 
-Responses to 2D:\
+* **Responses to 2D:\**
 2H: = normal\
 2S: = heart fit, forcing to 3H:\
 2NT = artificial game try\
@@ -87,13 +88,19 @@ Responses to 2D:\
 3N = to play\
 4x = Namyats\
 If they interfere after 2d:\
-2NT = bid your major\
-double = penalties\
-All else natural\
+> 2NT = bid your major\
+> double = penalties\
+> All else natural\<br>
 
-Responses to 2M:\
+* **Responses to 2M:\**
 2S: = to play\
 2NT = artificial game try, see below\
+> 3C: = min, clubs\
+> 3D: = min, diamonds\
+> 3H: = max, clubs\
+> 3S: = max, diamonds\
+> 3N = max, unwilling to play a partscore and hold appropriate minor such that 3M is not forcing<br>
+
 3C: = pass or correct\
 3D: = to play\
 3M = natural, blocking\
