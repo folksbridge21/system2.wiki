@@ -29,13 +29,10 @@ Double = usually a 5-card minor and a 4-card major
 3X = natural\
 
 Common abuses: 变异用法：
-3145 hands in balancing seat regularly double, even with no four-card major.\
-
-Very big hands (good 19+) start with double and rebid 2NT (or double) to try to expose a psych.\
-
-Good 4441 hands with a stiff minor can start with 2C:.\
-
-Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.
+> 3145 hands in balancing seat regularly double, even with no four-card major.<br>
+> Very big hands (good 19+) start with double and rebid 2NT (or double) to try to expose a psych.<br>
+> Good 4441 hands with a stiff minor can start with 2C <br>
+> Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.<br>
 
 * **Responses to Double:**
 
@@ -51,14 +48,14 @@ Single-suited minor hands often start with double, hoping to be able to play at 
 
 3C:,3D: = to play\
 3H:,3S: = natural, invitational, good suits\
-3NT = to play
+3NT = to play\
 4x = Namyats
 
 If they interfere after double:
 
 > 2NT = pick your minor\
 > all else natural (no way to find major)\
-> double suggests defending\ 
+> double suggests defending 
 
 * **Responses to 2C:**
 
@@ -73,7 +70,7 @@ If they interfere after double:
 3C: = natural preemptive\
 3D: = natural preemptive\
 3M = natural blocking, not invitational, 5-card suit\
-3N = to play
+3N = to play\
 4x = Namyats
 
 If they interfere after 2c:
