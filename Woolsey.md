@@ -19,17 +19,23 @@ Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.
 This is our version of this defense, originally published by Kit Woolsey in Bridge Today.\
 Initial Actions\
 Double = usually a 5-card minor and a 4-card major\
+>  2C- Asking minor, 2D Asking major\
 2C: = majors, 2D: asks for preference\
 2D: = one of the majors\
 2H: = H: and a minor\
 2S: = S: and a minor\
 2N = both minors\
 3X = natural\
+
 Common abuses:\
 3145 hands in balancing seat regularly double, even with no four-card major.\
+
 Very big hands (good 19+) start with double and rebid 2NT (or double) to try to expose a psych.\
+
 Good 4441 hands with a stiff minor can start with 2C:.\
-Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D: ask.\
+
+Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.\
+
 Responses to Double:\
 2C: = pass or correct After 2D:, 2H: is pass or correct\
 2D: = what's your major? (NB: NOT forcing)\
