@@ -19,7 +19,8 @@ Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.
 This is our version of this defense, originally published by Kit Woolsey in Bridge Today.\
 Initial Actions\
 Double = usually a 5-card minor and a 4-card major\
->  2C- Asking minor, 2D Asking major\
+>  2C- Asking minor, 2D Asking major\ <br/>
+
 2C: = majors, 2D: asks for preference\
 2D: = one of the majors\
 2H: = H: and a minor\
