@@ -66,6 +66,7 @@ If they interfere after double:
 2M = significant preference; xxx KQ bids 2D:\
 2NT = artificial game try\
 > 3C: = min, better hearts, etc.\ <br>
+> 3D: min, better spade
 
 3C: = natural preemptive\
 3D: = natural preemptive\
