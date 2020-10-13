@@ -22,8 +22,8 @@
 > 5-5 Major forcing, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
 > 5-5 Major slam interest, 1nt-2c-2d-4c  <br/>
 * 6张高花满贯兴趣的另外一种叫法<br/>
-> 1NT-2D-2H-4C， 6张高花满贯兴趣
-> 1NT-2D-2h_4D: 强烈满贯兴趣，开始RKC问叫 <br/>
+> 1NT-2D-2H-4C，6张高花满贯兴趣 <br/>
+> 1NT-2D-2h-4D: 强烈满贯兴趣，开始RKC问叫 <br/>
 
 
 一无将开叫后双高花如何应叫<br/>
