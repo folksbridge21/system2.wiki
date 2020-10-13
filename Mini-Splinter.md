@@ -8,7 +8,7 @@ One major opening, bid 3 level the other major mini splinter, opener relay to as
 1♠-pass-3♥*(singleton somewhere) – to ask, bid next step (3♠)
 Then 4C, 4D, 4H show singletons (direct bids)
 
-1♥ -pass-3♠*(singleton	somewhere) – 3NT to ask, 4♣ - 4♦ show singletons and 4♥ show spades
+1♥ -pass-2♠*(singleton	somewhere) – 2NT to ask, 3♣ -3♦ show singletons and 3♥ show spades
 
 1S/1H-3NT: 4333 to play
  
