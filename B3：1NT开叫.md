@@ -35,7 +35,7 @@
 * 1NT-2D-2H-4NT； quantitative, invit for slam (6h or 6nt), can stop in 4nt or 5H
 
 * 1NT-2c-2M,  高花配合后有满贯兴趣 
-> 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，由低到高答叫花色单张。。。<br/>
+> 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，按照LMH由低到高答叫花色单张。。。<br/>
 > > 例如： 1NT-2C-2H-3S- 有单缺，3NT 问单缺在哪里<br/>
 > >  1NT-2C-2H-3S-3nt-4c: 草花单张。。<br/>
 > >  1NT-2C-2H-3S-3nt-4D: 方片单张。。<br/>
