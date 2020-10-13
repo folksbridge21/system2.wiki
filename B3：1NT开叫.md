@@ -35,9 +35,10 @@
 * 1NT-2D-2H-4NT； quantitative, invit for slam (6h or 6nt), can stop in 4nt or 5H
 
 * 1NT-2c-2M,  高花配合后有满贯兴趣 
-> 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，答3nt表示另外一高花单张 4c/4d表示c/d单张。 开叫人的下一步叫牌就是扣叫。<br/>
+> 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，答3nt/4h 表示另外一高花单张 4c/4d表示c/d单张。 开叫人的下一步叫牌就是扣叫。<br/>
 > > 例如： 1NT-2C-2H-2S-2NT: 黑桃单张。<br/>
 > >  1NT-2C-2H-2S-3c: 草花单张。。<br/>
+> > 1NT-2C-2S-3NT: ask singlenton, 4C/4D, shortness in C/D, 4h. shortness in heart. <br/>
 
 > 1NT-2C-2M-4C，高花配合无单缺， 有满贯兴趣。<br/>
 > 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按标准RKC答控制 <br/>
