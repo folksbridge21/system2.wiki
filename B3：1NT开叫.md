@@ -39,7 +39,8 @@
 > > 例如： 1NT-2C-2H-2S-2NT: 黑桃单张。<br/>
 > >  1NT-2C-2H-2S-3c: 草花单张。。<br/>
 
-> 1NT-2C-2M-4C，高花配合无单却， 后续4d 扣叫。
+> 1NT-2C-2M-4C，高花配合无单缺， 有满贯兴趣。<br/>
+> 1NT-2C-2M-4D，高花配合无单缺， RKC 问叫开始，后续按标准RKC答控制 <br/>
 
 * [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 * [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
