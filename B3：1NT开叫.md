@@ -34,7 +34,7 @@
 
 * 1NT-2D-2H-4NT； quantitative, invit for slam (6h or 6nt), can stop in 4nt or 5H
 
-* 1NT-2c-2M,  高花配合后有满贯兴趣 
+* 1NT-2c-2M,  高花配合后有满贯兴趣 ,用modified BAZE Convention <br/>
 > 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，按照LMH由低到高答叫花色单张。。。<br/>
 > > 例如： 1NT-2C-2H-3S- 有单缺，3NT 问单缺在哪里<br/>
 > >  1NT-2C-2H-3S-3nt-4c: 草花单张。。<br/>
@@ -47,7 +47,7 @@
 > > 1NT-2C-2S-3H-3S-4D: H单张。。<br/>
 
 
-> 1NT-2C-2M-4C，高花配合无单缺， 有满贯兴趣。<br/>
+> 1NT-2C-2M-4C，高花配合无单缺， 有轻微满贯兴趣。<br/>
 > 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按标准RKC答控制 <br/>
 
 * [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
