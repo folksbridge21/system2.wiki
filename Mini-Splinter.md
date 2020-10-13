@@ -1,5 +1,5 @@
 * 9-12 大牌点，有单张，4张将牌支持
-* 1S-3H, 1H-2S, 后续relay问单张, 答新花表示单张
+* 1S-3H, 1H-2S, 后续relay问单张, 答叫花色是单张
 
 
 A jump shift or jump reverse (by opener or responder) to show a 4 card fit, a singleton or void in the named suit, and 16+ distributional points, and invitational values
