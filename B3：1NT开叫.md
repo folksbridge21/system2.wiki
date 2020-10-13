@@ -35,7 +35,7 @@
 * 1NT-2D-2H-4NT； quantitative, invit for slam (6h or 6nt), can stop in 4nt or 5H
 
 * 1NT-2c-2M,  高花配合后有满贯兴趣 
-> 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，答3nt表示另外一高花单张 4c/4d表示c/d单张。 开叫人的下一步叫牌就是扣叫<br/>
+> 1NT-2C-2M-3OM, 高花配合有单张，后续relay 问单张，答3nt表示另外一高花单张 4c/4d表示c/d单张。 开叫人的下一步叫牌就是扣叫。<br/>
 > 1NT-2C-2M-4C，高花配合无单却， 后续4d 扣叫。
 
 * [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
