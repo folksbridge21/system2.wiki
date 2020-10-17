@@ -2,5 +2,7 @@ Smith Echo - Used when opponents are playing a Notrump contract, a discard signa
 
 搭档无将首功后，对庄家出牌的第一张垫牌表示对搭档套的喜好。大牌表示搭档进手后继续功，小牌表示不鼓励。
 
-reverse smith echo是相反。
+reverse smith echo是相反 对庄家出牌的第一张垫牌,小牌表示欢迎搭档进手后继续功，大牌表示不鼓励。
+
+
 
