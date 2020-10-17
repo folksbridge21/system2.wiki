@@ -24,6 +24,6 @@
 [Serious 3NT](http://www.acblunit390.org/Simon/bob-ser3n.htm)  
 [Woolsey](https://github.com/folksbridge21/system2/wiki/Woolsey)<br/>
 [smith echo](https://github.com/folksbridge21/system2/wiki/Smith-Echo)<br/>
-[losing trick count_LTC][输顿定律](https://www.bridgewebs.com/porthcawl/LOSING%20TRICK%20COUNT.htm) <br/>
+[输顿定律](https://www.bridgewebs.com/porthcawl/LOSING%20TRICK%20COUNT.htm) <br/>
 [The NebulousTwo Club](https://www.bridgewebs.com/ocala/The%20Nebulous%20Two%20Club.pdf)
 
