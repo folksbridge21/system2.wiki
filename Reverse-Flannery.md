@@ -1,6 +1,6 @@
 ### Reverse Flannery: 
    开叫人低花开叫后，应叫人的2H/2S表示45/55/46/56的双高花<BR/>
-* 1m-2H: 5+S, 4+H, S>H, 7-9 points
+* 1m-2H: 5+S, 4+H, S>H, 5-9 points
 * 1m-2S: 5+S, 4+H, S>H, 10-11 points
 
 开叫人可以用2NT继续询问应叫人高低限 <BR/>
