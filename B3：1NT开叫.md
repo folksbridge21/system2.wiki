@@ -18,7 +18,7 @@
   * 3H: 15 to bad 16 pts with 4 card H
 * 双高花的应叫<br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
-> 逼叫实力，5-4, 用smolen, 6-4, smolen 再转 1nt-2c-2d-3h-3nt-4h, 4H6S <br/>
+> **逼叫实力，5-4, 用smolen, 6-4, 1nt 2C 2D 4H , transfer to S, shows 4h and 6S**<br/>
 > 5-5 Major forcing, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
 > 5-5 Major slam interest, 1nt-2c-2d-4c  <br/>
 * 6张高花满贯兴趣的另外一种叫法<br/>
@@ -26,13 +26,7 @@
 > 1NT-2D-2h-4D: 强烈满贯兴趣，开始RKC问叫 <br/>
 
 
-一无将开叫后双高花如何应叫<br/>
-| Major Length  | Inv | GF |
-| ------------- | ------------- | ------------- |
-| 4H4S | 1NT-2C-2D-2NT | 1NT-2C-2D-3NT
-| 4H5S | 1NT-2C-2D-2S*  | 1NT-2C-2D-3H
-| 5H4S | 1NT-2C-2D-2H*  | 1NT-2C-2D-3S
-| 5H5S | 1NT-2D-2H-2S  | 1NT-2H-2S-3H|
+
 
 *Note: we play garbage stayman only under 4-4-4-1 situation
 
