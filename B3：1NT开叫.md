@@ -16,9 +16,10 @@
   * 2S/3C/3D: max hand with 4 card H, doubleton in bid suit <br/>
   * 2NT: max hand with 3 card H with at least two honors <br/>
   * 3H: 15 to bad 16 pts with 4 card H
-* 双高花的应叫<br/>
+* 双高花的应叫 <br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > **逼叫实力，5-4, 用smolen, 6-4, 1nt 2C 2D 4H , transfer to S, shows 4h and 6S**<br/>
+> 6张红心4张黑桃，1NT-2C-2D-4D, transfer to H, also shows 4S<br/>
 > 5-5 Major forcing, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
 > 5-5 Major slam interest, 1nt-2c-2d-4c  <br/>
 * 6张高花满贯兴趣的另外一种叫法<br/>
