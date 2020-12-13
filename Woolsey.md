@@ -1,5 +1,5 @@
 Double  	
-* Penalty (against a weak 1NT).
+* Penalty (against a weak 1NT (11-15)).
 * A 4-card major with a longer minor (against strong NT) <br/>
    2C- Asking minor, 2D Asking major<br/>
 
