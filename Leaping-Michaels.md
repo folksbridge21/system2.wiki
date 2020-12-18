@@ -10,5 +10,5 @@ After an enemy 3C, a 4D jump overcall shows diamonds and an unspecified major.
 
 2H/2S-4C: C+the other major <br/>C
 2H/2S-4D: D+the other major <br/>
-2D-4D: C+one major <br/>
+2D-4C: C+one major <br/>
 3C-4D: D+one major <br/>
