@@ -10,10 +10,10 @@ Responses to 4NT RKCB (1430):<br/>
 5H: 2 or 5 key cards, but no Queen of the agreed suit <br/>
 5S: 2 or 5 key cards plus Queen of the agreed suit <br/>
 5NT: An even number of key cards plus an unspecified void <br/>
-6x (any suit): An odd number of key cards with a void. <br/><br/>
-
+6x (any suit): An odd number of key cards with a void. <br/>
 If 6x is below 6 of the agreed suit then the void is in the suit bid. <br/>
 If 6x is a bid in the agreed suit then the void is in an unspecified higher-ranking suit. <br/>
+
 After the 5C and 5D responses, the 4NT bidder can bid the next non-signoff step to further ask for the Queen of the trump suit. Here are the possible answers. <br/>
 Bidding the agreed suit at the cheapest level denies the Queen of the agreed suit. <br/>
 Bidding a new suit promises the Queen of the agreed suit plus the King of the suit bid. <br/>
