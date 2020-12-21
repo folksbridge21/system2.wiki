@@ -1,4 +1,4 @@
-Oppo 2D opening means 5H4S
+Oppo 2D opening means weak two for one of the majors
 
 https://www.bridgebum.com/defense_to_multi_2d_a.php <br/>
 
