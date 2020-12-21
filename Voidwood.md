@@ -1,6 +1,6 @@
 A slam-related Jump asking bid after partners have found a trump fit. The Jump Suit shows a void. In most situations, the void suit is bid at the 5 level.
 
-Answers: RKC1430: 14, 30, 2 without trump Q, 2 with trump Q
+Answers: RKC 03/14: 03, 14, 2 without trump Q, 2 with trump Q (updated on dec 12, 2020, according xiexie's suggest)
 
 For examples
 
