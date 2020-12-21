@@ -18,7 +18,9 @@ After the 5C and 5D responses, the 4NT bidder can bid the next non-signoff step 
 Bidding the agreed suit at the cheapest level denies the Queen of the agreed suit. <br/>
 Bidding a new suit promises the Queen of the agreed suit plus the King of the suit bid. <br/>
 Bidding 5NT promises the Queen of the agreed suit and denies a side King that can be shown below 6 of the agreed suit. <br/>
-A subsequent 5NT bid by the 4NT bidder (regardless of whether or not the Queen asking bid above has taken place) asks for specific Kings. The 5NT bid promises that all of the 5 key cards and the trump Queen (or 10-card trump fit) are accounted for. Here is how to answer 5NT. <br/>
+
+A subsequent 5NT bid by the 4NT bidder (regardless of whether or not the Queen asking bid above has taken place) asks for specific Kings. The 5NT bid promises that all of the 5 key cards and the trump Queen (or 10-card trump fit) are accounted for. <br/>
 If RKCB partner has a King that is lower-ranking than the agreed suit, he should bid that suit at the 6-level. If he has more than one such King, he should bid his lowest-ranking King. <br/>
 Otherwise the responder to RKCB should bid 6 of the agreed suit. <br/>
+
 Note: The RKCB partner is entitled to bid a grand slam if he thinks that 13 tricks are available. <br/>
