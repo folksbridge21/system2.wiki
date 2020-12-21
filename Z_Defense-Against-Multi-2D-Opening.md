@@ -2,7 +2,7 @@ Oppo 2D opening means weak two for one of the majors
 
 https://www.bridgebum.com/defense_to_multi_2d_a.php <br/>
 
-Overcall	Meaning <br/>
+Direct Seat<br/>
 Double:	A Takeout double of spades. <br/>
 2H:	A Takeout double of hearts. <br/>
 2S:	Natural, 5+ spades, non-forcing. <br/>
