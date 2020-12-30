@@ -8,7 +8,11 @@
 2.  1NT-2NT:5-5低花或者单套方片 <br/>
      >  1NT-2NT-3C，不喜欢方片 <br/>
      > 1NT-2NT-3D, 喜欢方片 <br/>
-* 3C Puppet stayman, 3D 5-5 minors GF, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
+* 3C: Modified puppet stayman,没有满贯兴趣，高花非4-4（最多4-3）: <br/>
+> 3D:没有五张高花，不否认四张高花，应叫人若有四张高花叫OM
+> 3H/3S: 五张所叫高花
+
+* 3D 5-5 minors GF, 3H/3S 3145/1354, 4S minor stayman no shortage. <br/>
 * 德克萨斯转换和Jacoby Transfer:  <br/>
 >  德克萨斯转换 on over 3c <br/>
    >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
