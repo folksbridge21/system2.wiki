@@ -2,19 +2,22 @@
 * Stayman/puppet stayman/garbage stayman ???? (only 4-4-4-1 weak hand) <br/>
   2C 邀叫一定有一高花<br/>
 * 低花转换：<br/>
-1. 1NT-2S：Range asking  <br/>
+1. 1NT-2S：Range asking or 单套C <br/>
      > 1nt-2S-2NT, 低限；<br/>
      > 1NT-2S-3C , 高限  <br/>
+     > 1NT-2S-2NT/3C-3D/3H/3S: 单套C强牌，扣叫 <br/>
 2.  1NT-2NT:5-5低花或者单套方片 <br/>
      >  1NT-2NT-3C，不喜欢方片 <br/>
-     > 1NT-2NT-3D, 喜欢方片 <br/>
+     >  1NT-2NT-3D, 喜欢方片 <br/>
 * 3C: Modified puppet stayman,没有满贯兴趣，高花非4-4（最多4-3）: <br/>
 > 3D:没有五张高花，不否认四张高花，应叫人若有四张高花叫OM <br/> 
 > 3H/3S: 五张所叫高花
 
 * 3D 5-5 minors GF, <br/>
-* 3H/3S 3145/1354, <br/>
-* 4S minor stayman no shortage. <br/>
+* 1NT - 3H/3S: 3145/1345<br/>
+* 4S minor stayman (4-4 minor), no singleton, strong slam interest. <br/>
+  > 1NT-4S-5C/5D: 有4张C/D <br/>
+  > 1NT-4S-4NT: 否认4张低花 <br/>
 * 德克萨斯转换和Jacoby Transfer:  <br/>
 >  德克萨斯转换 on over 3c <br/>
    >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
@@ -64,4 +67,8 @@
 * 1NT 2C (x), opener pass deny Club stopper, didnt deny major, responder rdbl to resume stayman, opener bid 2M/2D means have club stopper  <br/>
 > 1NT 2C (x) ?  <br/>
 > > Pass, no club stopper <br/>
-> > 2S, Spade, also have club stopper
+> > 2S, Spade, also have club stopper <br/>
+
+* 注意敌人加倍transfer
+* 1NT-2D-(x)-,  <br/>
+> pass否认3张H，2H显示3张H，rdbl显示D有实力，可以打2Dxx or 2H
