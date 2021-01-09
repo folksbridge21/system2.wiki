@@ -58,4 +58,12 @@ Suit: Natural<br/>
 2♥: ♠ and a minor<br/>
 2NT: Both minors<br/>
 
+#Defensive Bidding with a Strong Notrump<br/>
+1) Responder makes a negative response, opener makes a rebid of 1♥/1♠.<br/>
+a double shows a strong NT with 4 cards in opener's "suit", and 1NT shows a strong NT without 4 cards in opener's suit. <br/>
+2) Responder makes a negative response, opener rebids 1NT or higher.<br/>
+usually pass as opponents showed strong NT<br/>
+3) Responder makes a positive response.<br/>
+usually Pass<br/>
+
 
