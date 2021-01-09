@@ -43,3 +43,19 @@ X: 6+ HCP, 4+♦<br/>
 X: 4+ ♥<br/>
 2♣: Natural<br/>
 2♥: Cuebid<br/>
+
+(1♣) p (1♦) ? <br/>
+Dbl: Major-oriented T/O<br/>
+1♥/1♠: Natural<br/>
+1NT: Unspecified 6-card minor<br/>
+2♣/2♦: 5-card suit + a 4-card major<br/>
+2♥/2♠: Preemptive<br/>
+
+(1♣) p (1♥) ?<br/>
+Dbl: T/O against ♥<br/>
+Suit: Natural<br/>
+1NT: 4-card in the other major + longer minor<br/>
+2♥: ♠ and a minor<br/>
+2NT: Both minors<br/>
+
+
