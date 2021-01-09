@@ -16,3 +16,18 @@ X: Major-oriented T/O double (e.g. a normal T/O of 1♣ or 1♦, or any 18+ hand
 2♥/2♠: Weak jump overcall<br/>
 2NT: 5+♣ 5+♦<br/>
 3♣/3♦/3♥/3♠: Weak Jump Overcall<br/>
+
+Further bidding after (1♣) X - use their own system against the Polish Clubbers and use 1♦ as a negative <br/>
+(1♣) Dbl (Pass*) ?<br/>
+
+* Negative with 3+♣<br/>
+
+Pass: 6+ HCP with good 4-card ♣ or 5+♣ (bid 1NT if you don't want to pass)<br/>
+1♦: Negative (0-5)<br/>
+1♥/1♠: Natural, promises at least 6 HCP, forcing<br/>
+1NT: 6 - 10 HCP, no 4-card major, "to play"<br/>
+2♣: Cuebid (both majors)<br/>
+2♦: "Inverted minor": 11+ with 5+♦<br/>
+2♥♠: 6 - 9 HCP, 5-card suit<br/>
+2NT: Natural invitation, not enough ♣ to pass<br/>
+
