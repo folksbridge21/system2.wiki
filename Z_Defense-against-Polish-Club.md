@@ -39,3 +39,7 @@ X: 6+ HCP, 4+♦<br/>
 2♥/2♠: 6 - 9 HCP, 5+card<br/>
 2NT: Natural invitation<br/>
 
+(1♣) X(1♥) ?<br/>
+X: 4+ ♥<br/>
+2♣: Natural<br/>
+2♥: Cuebid<br/>
