@@ -7,7 +7,7 @@ Polish club 1C open can be any of:<br/>
 18+ any  <br/>
 
 
-Defence:<br/>
+# Defence<br/>
 X: Major-oriented T/O double (e.g. a normal T/O of 1♣ or 1♦, or any 18+ hand)<br/>
 1♦/1♥/1♠: Natural overcall<br/>
 1NT: 5+♣ with a 4-card major<br/>
@@ -58,7 +58,7 @@ Suit: Natural<br/>
 2♥: ♠ and a minor<br/>
 2NT: Both minors<br/>
 
-#Defensive Bidding with a Strong Notrump<br/>
+# Defensive Bidding with a Strong Notrump<br/>
 1) Responder makes a negative response, opener makes a rebid of 1♥/1♠.<br/>
 a double shows a strong NT with 4 cards in opener's "suit", and 1NT shows a strong NT without 4 cards in opener's suit. <br/>
 2) Responder makes a negative response, opener rebids 1NT or higher.<br/>
