@@ -20,7 +20,7 @@ X: Major-oriented T/O double (e.g. a normal T/O of 1♣ or 1♦, or any 18+ hand
 Further bidding after (1♣) X - use their own system against the Polish Clubbers and use 1♦ as a negative <br/>
 (1♣) Dbl (Pass*) ?<br/>
 
-* Negative with 3+♣<br/>
+Negative with 3+♣<br/>
 
 Pass: 6+ HCP with good 4-card ♣ or 5+♣ (bid 1NT if you don't want to pass)<br/>
 1♦: Negative (0-5)<br/>
