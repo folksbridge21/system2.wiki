@@ -1,4 +1,4 @@
-# 2NT open
+# 2NT 开叫后的应叫和再叫，我们用modified puppet stayman, 请注意下面的叫牌
 * 见讨论 [2nt discussion](https://github.com/folksbridge21/system2/discussions/3)
 
 
