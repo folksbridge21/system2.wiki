@@ -18,7 +18,7 @@ Muppet (Modified Puppet Stayman)包括两个主要的modifications。
 
 **2NT OPENING**   
 Note 1: Blue: bids by responder; Red: bids by opener.   
-Note 2: 2C强梅花后的2NT也使用Mpupprt. Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) and 2C-2H-2N.   
+Note 2: 2C强梅花后的2NT也使用Muppet. Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) and 2C-2H-2N.   
 
 * 2N-3C = Modi puppet Stayman 
     * 3D=one or two 4-card majors 
