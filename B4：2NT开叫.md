@@ -85,6 +85,8 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
     * 5N=single 6-card suit (minor), accepting slam invitation. Responder bid 6C to pass or correct
     * 6 suit=DONT, showing the suit bid and a higher suit, at least 44
     * 6N=to play
+
+
 下面是如何处理各种牌型：
 
 **均型牌**   
