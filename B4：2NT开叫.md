@@ -144,9 +144,8 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 | 2NT | Pass | 3♣ | Pass | 
 | 3♠1 | Pass | ?2 |  |
 
-|||
-|-|-|
 |1|5 ♠|  
+|-|-|
 |2|3N=to play  |
 |2|4C=ask minors | 
 |2|4D=Blank  
@@ -158,18 +157,16 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 | 2NT | Pass | 3♣ | Pass |  |
 | 3NT1 | Pass | ?2 |  |
 
-|||
-|-|-|
 |1|5 ♥  |
+|-|-|
 |2|pass=to play|  
 |2|4C=ask minors|  
 |2|4D=transfer to 4H|  
 |2|4S=keycard in ♥ | 
 |2|4N=quantitative |
 
-||
-| ----- |
 |  注意问出来5张高花之后，应叫方有支持的话就transfer，没支持就叫3N，或者4C问低花。另外，注意2N-3C;3N-4D的4D是transfer to 4H。  | 
+| ----- |
 
 
  
@@ -181,9 +178,8 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 | 3♥1 | Pass | 3NT2 | Pass |
 | Pass3 | Pass | 
 
-|||
-|-|-| 
 |1|no 4 or 5-card majors  
+|-|-| 
 |2|5♠ and 4♥  
 |3|no 3 ♠ nor 4 ♥  
 
@@ -193,15 +189,13 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 | 3♥1 | Pass | 4NT2 | Pass 
 | Pass3 | Pass |  
 
-|||
-|-|-| 
 |1|no 4 or 5-card majors  
+|-|-| 
 |2|5♠ and 4♥, inv to 6S or 6N  
 |3|no 3 ♠, no interest in 6N  
 
-|   |
-| ----- |
 |  If responder want to play 3N, he bid 3S; if he wants to invite to 6N, he bids 3S and then 4N after 3N. Note our 3NT/4NT bids promise ♠ and 3S bid denies ♠!  | 
+| ----- |
 
   
 应叫方4♠ and 5♥   
@@ -212,9 +206,8 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 | 3♥ | Pass | 3NT2 | Pass |
 | Pass3 | Pass | 
 
-|||
-|-|-|
 |1|transfer  
+|-|-|
 |2|5♥ and 4♠  
 |3|no 3 ♥ nor 4 ♠  
 
@@ -225,15 +218,11 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 | 3♥  | Pass | 4NT2 | Pass
 | Pass3 | Pass |  
 
-|||
-|-|-|
 |1|transfer  
+|-|-|
 |2|5♥ and 4♠, inv to 6H/6S/6N  
 |3|no 3 ♥ nor 4 ♠, no interest in 6N  
 
-|   |
-| ----- |
 |  3S and 4S relay to 3N and 4N, just as in the above case.  | 
+| ----- |
 
-|||
-|-|-|
