@@ -7,20 +7,25 @@ Responses to 4NT RKCB (1430):<br/>
 
 5C: 1 or 4 key cards <br/>
 5D: 0 or 3 key cards <br/>
-5H: 2 or 5 key cards, but no Queen of the agreed suit <br/>
-5S: 2 or 5 key cards plus Queen of the agreed suit <br/>
-5NT: An even number of key cards plus an unspecified void <br/>
-6x (any suit): An odd number of key cards with a void. <br/>
-If 6x is below 6 of the agreed suit then the void is in the suit bid. <br/>
-If 6x is a bid in the agreed suit then the void is in an unspecified higher-ranking suit. <br/>
+5H: 2 or 5 key cards, 无将牌Q <br/>
+5S: 2 or 5 key cards, 有将牌Q <br/>
+5NT:有偶数个关键张和一个缺门。  An even number of key cards plus an unspecified void <br/>
+6x (any suit): 有奇数个关键张和一个缺门。 An odd number of key cards with a void. <br/>
+> 如果6X套低于将牌，所叫套就是缺门。 If 6x is below 6 of the agreed suit then the void is in the suit bid. <br/>
+> 如果6X套是将牌，那么就有一个高于将牌的缺门。 If 6x is a bid in the agreed suit then the void is in an unspecified higher-ranking suit. <br/>
+> 1H-4H-4NT-6C： C缺门， 1H-4H-4NT-6H: 黑桃缺门 <br/>
 
-After the 5C and 5D responses, the 4NT bidder can bid the next non-signoff step to further ask for the Queen of the trump suit. Here are the possible answers. <br/>
-Bidding the agreed suit at the cheapest level denies the Queen of the agreed suit. <br/>
-Bidding a new suit promises the Queen of the agreed suit plus the King of the suit bid. <br/>
-Bidding 5NT promises the Queen of the agreed suit and denies a side King that can be shown below 6 of the agreed suit. <br/>
+5C/5D答控制后，接力叫品是问将牌Q: After the 5C and 5D responses, the 4NT bidder can bid the next non-signoff step to further ask for the Queen of the trump suit. Here are the possible answers. <br/>
 
-A subsequent 5NT bid by the 4NT bidder (regardless of whether or not the Queen asking bid above has taken place) asks for specific Kings. The 5NT bid promises that all of the 5 key cards and the trump Queen (or 10-card trump fit) are accounted for. <br/>
-If RKCB partner has a King that is lower-ranking than the agreed suit, he should bid that suit at the 6-level. If he has more than one such King, he should bid his lowest-ranking King. <br/>
-Otherwise the responder to RKCB should bid 6 of the agreed suit. <br/>
+> 叫回最低阶将牌是没有将牌Q。  <br/>
+> 叫新花是有将牌Q并且所叫花色有K。<br/>
+> 叫5NT有将牌Q，没有低于将牌花色上的K。<br/>
+> 1H-4H-4NT-5C-5D-5S: 有红心Q和SK, 1H-4H-4NT-5C-5D-5NT, 有红心Q，没有边花K。 1H-4H-4NT-5C-5D-5H, 没有红心Q.
+
+5C/5D答控制后，5NT是问特定的K，表明有5个关键张和将牌Q（或者联手10张将牌），有大满贯兴趣。答叫如下：<br/>
+> 在六阶叫低于将牌的新花，表明有K，有多个K，从最低级花色叫起。<br/>
+> 没有K叫回六阶将牌 （也可能有K高于将牌花色）<br/>
+
+
 
 Note: The RKCB partner is entitled to bid a grand slam if he thinks that 13 tricks are available. <br/>
