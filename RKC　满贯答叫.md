@@ -23,7 +23,7 @@ If no trump suit has been clearly agreed, the King of the most recently bid suit
 > 叫5NT有将牌Q，没有低于将牌花色上的K。<br/>
 > 1H-4H-4NT-5C-5D-5S: 有红心Q和SK, 1H-4H-4NT-5C-5D-5NT, 有红心Q，没有边花K。 1H-4H-4NT-5C-5D-5H, 没有红心Q.
 
-5C/5D答控制后，5NT是问特定的K，表明有5个关键张和将牌Q（或者联手10张将牌），有大满贯兴趣。答叫如下：<br/>
+5C/5D/5H/5S答控制后，5NT是问特定的K，表明有5个关键张和将牌Q（或者联手10张将牌），有大满贯兴趣。答叫如下：<br/>
 > 在六阶叫低于将牌的新花，表明有K，有多个K，从最低级花色叫起。<br/>
 > 没有K叫回六阶将牌 （也可能有K高于将牌花色）<br/>
 
