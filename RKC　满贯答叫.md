@@ -3,7 +3,8 @@ RKCB is a 4NT bid that, unlike regular Blackwood, asks for "key cards" instead o
 
 The 4 Aces plus the King of the agreed trump suit.<br/>
 If no trump suit has been clearly agreed, the King of the most recently bid suit is typically counted as the 5th key card.<br/>
-Responses to 4NT RKCB (1430):<br/>
+
+在将牌同意后，用4NT问关键张：答叫如下 （1430）：<br/>
 
 5C: 1 or 4 key cards <br/>
 5D: 0 or 3 key cards <br/>
