@@ -1,4 +1,6 @@
-# 2NT 开叫后的应叫和再叫，我们用modified puppet stayman, 请注意下面的叫牌
+# 2NT 开叫后的应叫和再叫
+
+* 我们用modified puppet stayman, 请注意下面的叫牌序列
 * 见讨论 [2nt discussion](https://github.com/folksbridge21/system2/discussions/3)
 
 
@@ -16,13 +18,13 @@ Muppet (Modified Puppet Stayman)包括两个主要的modifications。第一，3C
 Note 1: Blue: bids by responder; Red: bids by opener.   
 Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) and 2C-2H-2N.   
 
-* 2N-3C = Stayman 
+* 2N-3C = Modi puppet Stayman 
     * 3D=one or two 4-card majors 
         * 3H=4 ♠ (!)
         * 3S=4 ♥ (!)
         * 3N=to play, only has 3-card majors
         * 4C=asks minor with one or both minors, slamish. 
-            * 4D= 4+ ♦, responder: 4H to KCB / 4N to play
+            * 4D= 4+ ♦, responder: 4H to KCB / 4N to play: (KC use 14/30, 4h ask d kc, 4s 14 kc)
             * 4H= 4+ ♣, responder: 4S to KCB / 4N to play
             * 4S= both minors, impossible unless 2NT opener has (14)44
             * 4N= no minor support, to play
