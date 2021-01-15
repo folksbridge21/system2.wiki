@@ -1,7 +1,7 @@
 # 2NT 开叫后的应叫和再叫
 
-* 我们用modified puppet stayman, 请注意下面的叫牌序列
-* 见讨论 [2nt discussion](https://github.com/folksbridge21/system2/discussions/3)
+* 我们用modified puppet stayman, 请注意并按照下面的叫牌和应叫序列小心叫牌
+
 
 
 [Source](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=345&rootID=345&class=2&addhit=yes "Permalink to Display One Topic")
