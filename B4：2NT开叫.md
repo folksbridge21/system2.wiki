@@ -226,3 +226,36 @@ Note 2: Same sequences apply after 2C-2D-2H-2S-2N (24-25) and 2C-2D-2N (22-23) a
 |  3S and 4S relay to 3N and 4N, just as in the above case.  | 
 | ----- |
 
+
+应叫方55 majors，只是局牌的话，先转换到黑桃再叫4H。若有满贯兴趣，先转换到红心再叫3S relay到3N，如果开叫方叫4H表示有3张红心，应叫方可以4S问A。如果开叫方叫3N表示没有3张红心，应叫方再叫4H表示我还有5张黑桃。   
+
+| West |  North |  East |  South |  
+|--|--|--|--|
+| 2NT | Pass | 3♥ | Pass |  |
+| 3♠ | Pass | 4♥1 | All pass | 
+
+|1|55 majors without slam interest  
+|-|-|
+
+| West |  North |  East |  South |  
+|--|--|--|--|
+| 2NT | Pass | 3♦  | Pass | 
+| 3♥  | Pass | 3♠1 | Pass 
+| 4♥2 | Pass | 4♠3 |  
+  
+|1|relay, denying 4♠ for now  
+|-|-|
+|2|agree ♥  
+|3|ignore ♠ suit, keycard in ♥  
+
+
+| West |  North |  East |  South |  
+| --- | ---- | --- | ---- |  
+| 2NT | Pass | 3♦  | Pass |
+| 3♥  | Pass | 3♠1 | Pass 
+| 3NT2 | Pass | 4♥3 |  
+
+|1|relay, denying 4♠ for now  
+|-|-|
+|2|no 3 ♥  
+|3|55 majors with slam interest  
