@@ -1,25 +1,8 @@
-Double  	
-* Penalty (against a weak 1NT (11-15)).
-* 高花4张低花5张： A 4-card major with a longer minor (against strong NT) <br/>
-  ** 2C- Asking minor, 2D Asking major**<br/>
 
-
-2C 	双高花：At least 5-4 or 4-5 in hearts and spades. <br/>
-2D 	一个高花：6+ hearts or 6+ spades (no side suit).<br/>
-2H	5张红心和5张低花： At least 5-5 in hearts and a minor.<br/>
-2S 	5张黑桃和5张低花 At least 5-5 in spades and a minor.<br/>
-2NT  	双低： At least 5-5 in clubs and diamonds.<br/>
-3X：    自然
-
-注意： 单套牌需要好的六张或者超好的五张 <br/>
-(1NT)-2D， 单套高花 <br/>
-> (1NT)-2D-（P）-2S: 争叫人搭档的2S表明我至少有3-4张红心，能承受在三阶打红心定约，搭档你要是黑桃，你可以pass, 你要是红桃好牌你可以进局。<br/>
- 
 Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.org/system/woolsey.html)
 
-This is our version of this defense, originally published by Kit Woolsey in Bridge Today.\
-Initial Actions\
-Double = usually a 5-card minor and a 4-card major
+
+Double = usually a 5-card minor and a 4-card major （Penalty against a weak 1NT (11-15)？）
 >  2C- Asking minor, 2D Asking major <br/>
 
 2C: = majors, 2D: asks for preference\
@@ -34,13 +17,16 @@ Common abuses: 变异用法：
 > Very big hands (good 19+) start with double and rebid 2NT (or double) to try to expose a psych.<br>
 > Good 4441 hands with a stiff minor can start with 2C <br>
 > Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.<br>
+>注意： 单套牌需要好的六张或者超好的五张 <br/>
+(1NT)-2D， 单套高花 <br/>
+> (1NT)-2D-（P）-2S: 争叫人搭档的2S表明我至少有3-4张红心，能承受在三阶打红心定约，搭档你要是黑桃，你可以pass, 你要是红桃好牌你可以进局。<br/>
 
 * **Responses to Double:**
 
-2C: = pass or correct After 2D:, 2H: is pass or correct\
+2C: = Asking minor, 加被人是梅花可以pass, 否则叫2D \
 2D: = what's your major? (NB: NOT forcing)\
 2H,2S: = natural, to play\
-2NT = artificial, please describe minor
+2NT = artificial, please describe minor,邀叫实力
 > 3C: = min clubs\
 > 3D: = min diamonds\
 > 3H: = max clubs\
@@ -60,7 +46,7 @@ If they interfere after double:
 
 * **Responses to 2C:**
 
-2D: = you pick\
+2D: = you pick a major\
 2M = significant preference; xxx KQ bids 2D:\
 2NT = artificial game try\
 > 3C: = min, hearts better then spade <br> 
