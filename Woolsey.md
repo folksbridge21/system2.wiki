@@ -1,14 +1,15 @@
 Double  	
 * Penalty (against a weak 1NT (11-15)).
-* A 4-card major with a longer minor (against strong NT) <br/>
-   2C- Asking minor, 2D Asking major<br/>
+* 高花4张低花5张： A 4-card major with a longer minor (against strong NT) <br/>
+  ** 2C- Asking minor, 2D Asking major**<br/>
 
 
-2C 	At least 5-4 or 4-5 in hearts and spades. <br/>
-2D 	6+ hearts or 6+ spades (no side suit).<br/>
-2H	At least 5-5 in hearts and a minor.<br/>
-2S 	At least 5-5 in spades and a minor.<br/>
-2NT  	At least 5-5 in clubs and diamonds.<br/>
+2C 	双高花：At least 5-4 or 4-5 in hearts and spades. <br/>
+2D 	一个高花：6+ hearts or 6+ spades (no side suit).<br/>
+2H	5张红心和5张低花： At least 5-5 in hearts and a minor.<br/>
+2S 	5张黑桃和5张低花 At least 5-5 in spades and a minor.<br/>
+2NT  	双低： At least 5-5 in clubs and diamonds.<br/>
+3X：    自然
 
 注意： 单套牌需要好的六张或者超好的五张 <br/>
 (1NT)-2D， 单套高花 <br/>
