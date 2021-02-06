@@ -107,7 +107,7 @@ If they interfere after 2M (including double):
 
 If they double an artificial bid, unsolicited bids are interest in playing the suit bid. Pass is to play the artificial suit; redouble is no opinion.
 
-**Mnemonic for interference: If no long suit is sure, 2NT asks. All else natural.**
+**Woolsey争叫被对方干扰后的叫牌规则: 如果不确定争叫套，用2nt问叫； If no long suit is sure, 2NT asks. All else natural.**
 
 Over 2M, 2NT is an artificial game try and 3C: asks for correction to diamonds if appropriate.
 
