@@ -31,7 +31,7 @@
 * 1NT-(P)-2C-(X)-2H/2S: 4 card in H/S with stopper in C
 * 1NT-(P)-2C-(X)-XX: good four card C, implying no 4 card major, to play, max hand 
 * 1NT-(P)-2C-(X)-2D: D suit with stopper in C
-* 1NT-(P)-2C-(X)-P-(P)-XX-(P)-2D/2H/2S: D，没有高华，2h, 4张黑桃，2s, 4张红心，2nt: 4-4高花，让搭档做庄。 （基本概念就是stayman被加倍后，没有C大牌，有一高花，第一轮不叫自己的高华，让搭档再加倍，重启stayman. 然后按转移叫来答，让搭档做庄，保护搭档的梅花大牌。）如果有梅花stopper, 直接叫高华。
+* 1NT-(P)-2C-(X)-P-(P)-XX-(P)-2D/2H/2S: D，没有高华，2h： 4张黑桃，2s： 4张红心，2nt: 4-4高花，让搭档做庄。 （基本概念就是stayman被加倍后，没有C大牌，有一高花，第一轮不叫自己的高华，让搭档再加倍，重启stayman. 然后按转移叫来答，让搭档做庄，保护搭档的梅花大牌。）如果有梅花stopper, 直接叫高华。
 * 1NT-(P)-2D-(X)-P: 2 card H
 * 1NT-(P)-2D-(X)-2H: 3 card H
 * 1NT-(P)-2D-(X)-2NT: super accept with D stopper
