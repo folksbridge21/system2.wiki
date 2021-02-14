@@ -17,3 +17,6 @@ others, 14/03/25 no Q/25 w. Q, after response, adding one level to ask Q, adding
 
 问叫人任何时候回到五阶低花将牌，就是to play
 > 1c-4c-4NT (2kc without q)-5c, 5c is to play, 5d is ask Q
+
+1c-4c, kc asking: 4d: no interest, 4H-14, 4s-30, 4NT-2KC without Q, 5c: two kc with Q <br/>
+1D-4D: ks asking: 4H: no interest, 4S-14, 4NT-30, 5C-2KC without Q, 5D: two KC with Q <br/>
