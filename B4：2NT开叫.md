@@ -257,3 +257,11 @@ Note 2: 2C强梅花后的2NT也使用Muppet. Same sequences apply after 2C-2D-2H
 |-|-|
 |2|no 3 ♥  
 |3|55 majors with slam interest  
+
+### 转移叫被加倍后的
+* 2NT-3S-(x)-?
+> 1: Pass, no stoppeer in S <br/>
+> 2: rdbl, 有黑桃惩罚能力，搭档可以放罚  <br/>
+> 3：3nt: 接受转换，有黑桃止张  <br/>
+
+
