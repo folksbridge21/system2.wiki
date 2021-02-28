@@ -1,9 +1,10 @@
-## * 1NT-(X)-: system on 
+## * 1NT-(X/2c)-: system on 
 * 1NT-(X)-2C: stayman
 * 1NT-(X)-2D: transfer
 * 1NT-(X)-2H: transfer
 * 1NT-(X)-2S: range asking
 * 1NT-(X)-2NT: transfer to D
+* 1NT-(2C)-X: Stayman
 
 
 ## * 1NT-(2D/2H/2S)-: system off
