@@ -12,14 +12,6 @@ for strong NT: Double = usually a 5-card minor and a 4-card major <br/>
 2N = both minors\
 3X = natural\
 
-Common abuses: 变异用法：
-> 3145 hands in balancing seat regularly double, even with no four-card major.<br>
-> Very big hands (good 19+) start with double and rebid 2NT (or double) to try to expose a psych.<br>
-> Good 4441 hands with a stiff minor can start with 2C <br>
-> Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.<br>
->注意： 单套牌需要好的六张或者超好的五张 <br/>
-(1NT)-2D， 单套高花 <br/>
-> (1NT)-2D-（P）-2S: 争叫人搭档的2S表明我至少有3-4张红心，能承受在三阶打红心定约，搭档你要是黑桃，你可以pass, 你要是红桃好牌你可以进局。<br/>
 
 * **Responses to Double:**
 
@@ -125,3 +117,12 @@ Woolsey 2M\
 Hamilton 2M\
 Woolsey double if comp\
 Michaels cue-bids of a major
+
+Common abuses: 变异用法：
+> 3145 hands in balancing seat regularly double, even with no four-card major.<br>
+> Very big hands (good 19+) start with double and rebid 2NT (or double) to try to expose a psych.<br>
+> Good 4441 hands with a stiff minor can start with 2C <br>
+> Single-suited minor hands often start with double, hoping to be able to play at the 2-level. These hands will pass a 2D ask.<br>
+>注意： 单套牌需要好的六张或者超好的五张 <br/>
+(1NT)-2D， 单套高花 <br/>
+> (1NT)-2D-（P）-2S: 争叫人搭档的2S表明我至少有3-4张红心，能承受在三阶打红心定约，搭档你要是黑桃，你可以pass, 你要是红桃好牌你可以进局。<br/>
