@@ -13,7 +13,7 @@ for strong NT: Double = usually a 5-card minor and a 4-card major <br/>
 3X = natural\
 
 
-* **Responses to Double:**
+* **Responses to Double: for strong NT open**
 
 2C: = Asking minor, 加被人是梅花可以pass, 否则叫2D \
 2D: = what's your major? (NB: NOT forcing)\
