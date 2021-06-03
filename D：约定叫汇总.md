@@ -17,6 +17,7 @@
 [[Unusual vs. unusual inc. Michaels]]<br/>
 [[Leaping-Michaels]]<br/>
 [[Lebensohl after Weak two]]<br/>
+[Lebensohl after 1nt openeing](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Maximal Overcall Double](https://github.com/folksbridge21/system2/wiki/Max-Double)<br/>
 [[Snapdragon Double]]<br/>
 [Lead-Directing Double](http://kwbridge.com/leaddbl.htm)<br/>
