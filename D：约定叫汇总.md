@@ -1,5 +1,6 @@
 ## 约定叫 <br>
 
+
 [[Ingberman]]<br/>
 [[XYZ]]<br/>
 [[Reverse Flannery]]<br/>
@@ -7,7 +8,6 @@
 [[Jacoby 2NT]]<br/>
 [[Mini Splinter]]<br/>
 [[Wolff Signoff]]<br/>
-[[Lebensohl after 1NT]]<br/>
 [Kokish](https://github.com/folksbridge21/system2/wiki/B5%EF%BC%9A2C%E5%BC%BA%E5%BC%80%E5%8F%AB%E5%90%8E%E7%9A%84%E5%8F%AB%E7%89%8C#kokish) <br/>
 [RKC 答叫](https://github.com/folksbridge21/system2/wiki/RKC%E3%80%80%E6%BB%A1%E8%B4%AF%E7%AD%94%E5%8F%AB)<br/>
 [[Minorwood]]<br/>
