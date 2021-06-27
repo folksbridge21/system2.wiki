@@ -5,97 +5,97 @@ Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.
 for strong NT: Double = usually a 5-card minor and a 4-card major <br/>
 **for weak 1nt (11-15): double= Penalty : respond bid like 1nt open, sys on.**  <br/>
 
-2C: = majors, respond bid 2D: asks for preference\
-2D: = one of the majors\
-2H: = H: and a minor\
-2S: = S: and a minor\
-2N = both minors\
-3X = natural\
+2C: = majors, respond bid 2D: asks for preference <br/>
+2D: = one of the majors <br/>
+2H: = H: and a minor <br/>
+2S: = S: and a minor <br/>
+2N = both minors <br/>
+3X = natural <br/>
 
 
 * **Responses to Double: for strong NT open**
 
-2C: = Asking minor, 加被人是梅花可以pass, 否则叫2D \
-2D: = what's your major? (NB: NOT forcing)\
-2H,2S: = natural, to play\
+2C: = Asking minor, 加被人是梅花可以pass, 否则叫2D  <br/>
+2D: = what's your major? (NB: NOT forcing) <br/>
+2H,2S: = natural, to play <br/>
 2NT = artificial, please describe minor,邀叫实力
-> 3C: = min clubs\
-> 3D: = min diamonds\
-> 3H: = max clubs\
-> 3S: = max diamonds\
+> 3C: = min clubs <br/>
+> 3D: = min diamonds <br/>
+> 3H: = max clubs <br/>
+> 3S: = max diamonds <br/>
 
 
-3C:,3D: = to play\
-3H:,3S: = natural, invitational, good suits\
-3NT = to play\
+3C:,3D: = to play <br/>
+3H:,3S: = natural, invitational, good suits <br/>
+3NT = to play <br/>
 4x = Namyats
 
 If they interfere after double:
 
-> 2NT = pick your minor\
-> all else natural (no way to find major)\
+> 2NT = pick your minor <br/>
+> all else natural (no way to find major) <br/>
 > double suggests defending 
 
 * **Responses to 2C:**
 
-2D: = you pick a major\
-2M = significant preference; xxx KQ bids 2D:\
-2NT = artificial game try\
+2D: = you pick a major <br/>
+2M = significant preference; xxx KQ bids 2D: <br/>
+2NT = artificial game try <br/>
 > 3C: = min, hearts better then spade <br> 
 > 3D: min, spade better then heart <br>
 > 3H: Max, heart better<br>
 > 3S: Max, Spade better<br>
 
-3C: = natural preemptive\
-3D: = natural preemptive\
-3M = natural blocking, not invitational, 5-card suit\
-3N = to play\
+3C: = natural preemptive <br/>
+3D: = natural preemptive <br/>
+3M = natural blocking, not invitational, 5-card suit <br/>
+3N = to play <br/>
 4x = Namyats
 
 If they interfere after 2c:
-> Everything is natural, including double\ <br>
+> Everything is natural, including double<br>
 
 * **Responses to 2D:**
 
-2H: = normal\
-2S: = heart fit, forcing to 3H:\
-2NT = artificial game try\
+2H: = normal <br/>
+2S: = heart fit, forcing to 3H: <br/>
+2NT = artificial game try <br/>
 > 3C: = min, hearts, etc.<br>
 > 3D: min, spade suit <br>
 > 3H: Max, Heart <br>
 > 3S: Max, Spade <br>
 > after 2NT, 4M by responder is to play<br>
 
-3C:,3D: = to play\
-3H: = pass or correct, blocking\
-3S: = pass or correct\
-3N = to play\
+3C:,3D: = to play <br/>
+3H: = pass or correct, blocking <br/>
+3S: = pass or correct <br/>
+3N = to play <br/>
 4x = Namyats\
 If they interfere after 2d:
-> 2NT = bid your major\
-> double = penalties\
-> All else natural\<br>
+> 2NT = bid your major <br/>
+> double = penalties <br/>
+> All else natural<br>
 
 * **Responses to 2M:**
 
-2S: = to play\
+2S: = to play <br/>
 2NT = artificial game try, see below
-> 3C: = min, clubs\
-> 3D: = min, diamonds\
-> 3H: = max, clubs\
-> 3S: = max, diamonds\
+> 3C: = min, clubs <br/>
+> 3D: = min, diamonds <br/>
+> 3H: = max, clubs <br/>
+> 3S: = max, diamonds <br/>
 > 3N = max, unwilling to play a partscore and hold appropriate minor such that 3M is not forcing<br>
 
-3C: = pass or correct\
-3D: = to play\
-3M = natural, blocking\
-3OM = natural, preemptive\
-3N = to play\
-4x = Namyats\
+3C: = pass or correct <br/>
+3D: = to play <br/>
+3M = natural, blocking <br/>
+3OM = natural, preemptive <br/>
+3N = to play <br/>
+4x = Namyats <br/>
 If they interfere after 2M (including double):
-> 2NT = bid your minor\
-> 3C: = natural\
-> All else natural\
+> 2NT = bid your minor <br/>
+> 3C: = natural <br/>
+> All else natural <br/>
 
 If they double an artificial bid, unsolicited bids are interest in playing the suit bid. Pass is to play the artificial suit; redouble is no opinion.
 
@@ -103,19 +103,19 @@ If they double an artificial bid, unsolicited bids are interest in playing the s
 
 Over 2M, 2NT is an artificial game try and 3C: asks for correction to diamonds if appropriate.
 
-Responses to 2NT:\
-3C: = min, clubs\
-3D: = min, diamonds\
-3H: = max, clubs\
-3S: = max, diamonds\
-3N = max, unwilling to play a partscore and hold appropriate minor such that 3M is not forcing.\
+Responses to 2NT: <br/>
+3C: = min, clubs <br/>
+3D: = min, diamonds <br/>
+3H: = max, clubs <br/>
+3S: = max, diamonds <br/>
+3N = max, unwilling to play a partscore and hold appropriate minor such that 3M is not forcing. <br/>
 
 
 We play the 2NT ask after:
 
-Woolsey 2M\
-Hamilton 2M\
-Woolsey double if comp\
+Woolsey 2M <br/>
+Hamilton 2M <br/>
+Woolsey double if comp <br/>
 Michaels cue-bids of a major
 
 Common abuses: 变异用法：
