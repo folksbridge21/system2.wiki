@@ -4,7 +4,7 @@
 * 2♣ -relay to 2♦. 
 > 1C-1H/1S-1NT-2C-2D-2H/S, 5M, invit
 * 2♦ Artificial and game forcing.
-* 2NT - relay to 3C
+* 2NT - relay to 3C：1X 1Y 1Z 2NT, relay to 3c.
 * 3♦/3♥/3♠ Strong suit or support – slam try.
 > 打XYZ, 所有邀叫都走2C, 逼叫可以用各种手段
   应叫人不使用XYZ,跳叫新花都是5-5套, GF <BR/>
