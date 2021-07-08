@@ -20,6 +20,6 @@ Scenario Analysis:
 | good 4 to bad 7  | 5-4 or longer  | 1S then rebid 2S if needed
 | 7-9  | 5-4 or longer  | 2H
 | 10-11 (inv) | 5-4 or longer  | 2S
-| 12+ (GF) | 5-4 or longer  | 1S then rebid 2H for GF
+
 
 Reverse Flannery is off after X. 2H/2s is 6+H/S, 6- points
