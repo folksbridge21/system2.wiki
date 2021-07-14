@@ -16,6 +16,7 @@
 [[Voluntary Bid of 5 of a Major]]<br/>
 [[Unusual vs. unusual inc. Michaels]]<br/>
 [[Leaping-Michaels]]<br/>
+[Equal Level Conversion Double](https://www.larryco.com/bridge-articles/equal-level-conversion-doubles)
 [[Lebensohl after Weak two]]<br/>
 [Lebensohl after 1nt openeing](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 [Maximal Overcall Double](https://github.com/folksbridge21/system2/wiki/Max-Double)<br/>
