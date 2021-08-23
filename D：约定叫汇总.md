@@ -28,4 +28,4 @@
 [smith echo](https://github.com/folksbridge21/system2/wiki/Smith-Echo)<br/>
 [输顿定律](https://www.bridgewebs.com/porthcawl/LOSING%20TRICK%20COUNT.htm) <br/>
 [The NebulousTwo Club](https://www.bridgewebs.com/ocala/The%20Nebulous%20Two%20Club.pdf)
-
+[Kickback](https://github.com/folksbridge21/system2/wiki/Kickback-RKC)
