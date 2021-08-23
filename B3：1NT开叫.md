@@ -12,6 +12,7 @@
 * 3C: Modified puppet stayman,没有满贯兴趣，高花非4-4（最多4-3）: <br/>
 > 3D:没有五张高花，不否认四张高花，应叫人若有四张高花叫OM <br/> 
 > 3H/3S: 五张所叫高花
+> we dont bid 3nt to show no majors, we bid 3d to hide one major
 
 * 3D 5-5 minors GF, <br/>
 * 1NT - 3H/3S: 3145/1345<br/>
