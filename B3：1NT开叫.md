@@ -18,13 +18,11 @@
 * 4S minor stayman (4-4 minor), no singleton, strong slam interest. <br/>
   > 1NT-4S-5C/5D: 有4张C/D <br/>
   > 1NT-4S-4NT: 否认4张低花 <br/>
-* 德克萨斯转换和Jacoby Transfer:  <br/>
+* 高花德克萨斯转换和Jacoby Transfer:  <br/>
 >  德克萨斯转换 on over 3c <br/>
    >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
-* Super Accept - Using 1NT-2D transfer to H as an example: <br/>
-  * 2S/3C/3D: max hand with 4 card H, doubleton in bid suit <br/>
-  * 2NT: max hand with 3 card H with at least two honors <br/>
-  * 3H: 15 to bad 16 pts with 4 card H
+   >  超级接受： 4张待转移套，好的16点以上 <br/>
+  > > 1NT-2D-3H:16-17 pts with 4 card H
 * 双高花的应叫 <br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > **逼叫实力，5-4, 用smolen, 6-4, 1nt 2C 2D 4H , transfer to S, shows 4h and 6S**<br/>
