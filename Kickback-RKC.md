@@ -12,6 +12,6 @@ The regular RKC are minor wood are off after kickback is used - decision pending
 
 Reference:<br/>  
 
-[Kickback](http://www.acblunit390.org/Simon/kickback.htm)
+[Kickback](http://www.acblunit390.org/Simon/kickback.htm)<br/>
 [Kickback from Jeff Rubens](https://www.bridgeguys.com/conventions-kickback_jeff_rubens/)
 
