@@ -7,7 +7,7 @@ Kickback - A variation of Roman Keycard Blackwood using one suit above four of t
 Bid two suit above the trump is cue bid.<br/>  
 Bid 4NT is a cue bid to the suit above trump.<br/>  
 
-The regular RKC are minor wood are off after kickback is used - decision pending.<br/>  
+The regular RKC and minor wood are off after kickback is used. <br/>  
 
 
 Reference:<br/>  
