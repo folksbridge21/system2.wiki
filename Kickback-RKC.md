@@ -14,4 +14,4 @@ Reference:<br/>
 
 [Kickback](http://www.acblunit390.org/Simon/kickback.htm)<br/>
 [Kickback from Jeff Rubens](https://www.bridgeguys.com/conventions-kickback_jeff_rubens/)
-
+[Summary of KB (from xiexie)](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
