@@ -8,7 +8,7 @@ Bid two suit above the trump is cue bid.<br/>
 Bid 4NT is a cue bid to the suit above trump.<br/>  
 
 The regular RKC and minor wood are off after kickback is used. <br/>  
-[Summary of KB (from xiexie)](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
+[Summary of KB ](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
 
 Reference:<br/>  
 
