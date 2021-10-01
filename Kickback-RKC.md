@@ -50,3 +50,5 @@ Q问叫和不逼叫的Q问叫 <br/>
 K问叫<br/>
 当反冲问叫比将牌花色加一级还高时，如果还有空间，K问叫是五阶将牌花色加一级的叫品，就是正常情况下的五阶反冲叫品。<br/>
 如果没有空间，也就是说第一轮答叫会越过将牌花色，那就说明答叫人早已经用“延伸”方式显示边花K了。<br/>
+
+[温桥版本](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
