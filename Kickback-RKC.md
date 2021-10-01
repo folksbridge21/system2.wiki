@@ -1,8 +1,8 @@
 Kickback - A variation of Roman Keycard Blackwood using one suit above four of the partnership's agreed trump suit as a keycard asking bid.<br/>  
 Our system is based on Robert Munger's book [Kickback: Slam Bidding at Bridge, Second Edition, 2019](https://www.goodreads.com/book/show/51814016-kickback) <br/>
-中文翻译：[反冲问叫 - by Robert Monger](https://mp.weixin.qq.com/s/5nwzMveg9Ba4KR1SxB1qYQ) <br/>
+中文翻译：[反冲问叫 - by Robert Monger](https://mp.weixin.qq.com/s/5nwzMveg9Ba4KR1SxB1qYQ) <br/><br/>
 Note: <br/>
-* the book recommended answering 0314 instead of 1430, while kickback suit is trump +1, while both approached can be used. We use 1430 throughout, pending group discussion; <br/>
+* the book recommended answering RKC 0314 instead of 1430, while kickback suit is trump +1. As both approached can be used, we use 1430 throughout, pending group discussion; <br/>
 * The book can be divided into two parts: Chapter 1 to Chapter 7 is mandatory, Chapter 8 onward is optional. We will adopt mandatory first, adding optional in later stage; <br/>
 * this note is only a summary, players are required to read the whole book and examples to understand the mechanism. <br/>
 
