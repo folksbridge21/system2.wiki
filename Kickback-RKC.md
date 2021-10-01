@@ -53,9 +53,14 @@ K问叫<br/>
 
 **对方干扰后**<br/>
 ROPI和DOPI:<br/>
-1. X or XX：0或3个关键张
-1. Pass：1或4个关键张
-1. 加一级：2个关键张，没有将牌Q
-1. 加二级：2个关键张，有将牌Q
+1. X or XX：0或3个关键张<br/>
+2. Pass：1或4个关键张<br/>
+3. 加一级：2个关键张，没有将牌Q<br/>
+4. 加二级：2个关键张，有将牌Q<br/>
+
+DEPO
+对方的争叫达到五阶将牌水平或更高时，答叫人使用DEPO：<br/>
+X：偶数个关键张（0或2或4个<br/>
+Pass：奇数个关键张（1或3个）<br/>
 
 [温桥版本](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
