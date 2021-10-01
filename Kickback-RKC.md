@@ -1,4 +1,9 @@
 Kickback - A variation of Roman Keycard Blackwood using one suit above four of the partnership's agreed trump suit as a keycard asking bid.<br/>  
+Our system is based on Robert Munger's book <Slam Bidding at Bridge>  <br/>
+[反冲问叫 - by Robert Monger](https://mp.weixin.qq.com/s/5nwzMveg9Ba4KR1SxB1qYQ)
+
+
+
 1st step: 1/4 key cards<br/> 
 2nd step: 0/3 key cards <br/>
 3rd step: 2 key card without Q <br/>
