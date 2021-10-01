@@ -1,10 +1,19 @@
 Kickback - A variation of Roman Keycard Blackwood using one suit above four of the partnership's agreed trump suit as a keycard asking bid.<br/>  
 Our system is based on Robert Munger's book <Slam Bidding at Bridge>:  <br/>
-[反冲问叫 - by Robert Monger](https://mp.weixin.qq.com/s/5nwzMveg9Ba4KR1SxB1qYQ) 
+[反冲问叫 - by Robert Monger](https://mp.weixin.qq.com/s/5nwzMveg9Ba4KR1SxB1qYQ) <br/>
 Note: <br/>
 * the book recommended answering 0314 instead of 1430, while kickback suit is trump +1, while both approached can be used. We use 1430 throughout, pending group discussion; <br/>
 * The book can be divided into two parts: Chapter 1 to Chapter 7 is mandatory, Chapter 8 onward is optional. We will adopt mandatory first, adding optional in later stage; <br/>
 * this note is only a summary, players are required to read the whole book and examples to understand the mechanism. <br/>
+
+确定将牌及反冲花色 <br/>
+1. 如果只有一个花色被加叫过，这个花色就是将牌花色，这是唯一之选。<br/>
+2. 如果有两个花色被加叫过，我们改用六关键张反冲问叫。<br/>
+3. 如果没有花色被加叫过，以最后一声叫牌的花色为准，高于四阶该花色的、最便宜的未叫品目叫品是反冲问叫。在这种进程中，将牌是临时的，问叫人可能会回到先前叫过的花色上。<br/>
+4. 如果没有同意的将牌花色，而且我们已一路叫到了四阶，这时的4NT是自然的，不逼叫。<br/>
+
+
+
 
 
 
