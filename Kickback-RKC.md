@@ -26,21 +26,3 @@ K问叫保证联手有所有的关键张，包括将牌Q。不过K问叫不一�
 1. 有将牌Q，同时至少有一个边花K时，答叫人以比五阶反冲品目更高一级的叫品为起点，按从近到远的方式显示K。这和K问叫后的答叫是一样的。<br/>
 1. 有将牌Q，但没有边花特征，也没有边花K时，答叫人直接跳叫六阶将牌。<br/>
 
-
-
-1st step: 1/4 key cards<br/> 
-2nd step: 0/3 key cards <br/>
-3rd step: 2 key card without Q <br/>
-4th step: 2 key cards with Q <br/>
-
-Bid two suit above the trump is cue bid.<br/>  
-Bid 4NT is a cue bid to the suit above trump.<br/>  
-
-The regular RKC and minor wood are off after kickback is used. <br/>  
-[Summary of KB ](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
-
-Reference:<br/>  
-
-[Kickback](http://www.acblunit390.org/Simon/kickback.htm)<br/>
-[Kickback from Jeff Rubens](https://www.bridgeguys.com/conventions-kickback_jeff_rubens/)<br/>
-
