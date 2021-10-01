@@ -53,9 +53,9 @@ K问叫<br/>
 
 **对方干扰后**<br/>
 ROPI和DOPI:<br/>
-* X or XX：0或3个关键张
-* Pass：1或4个关键张
-* 加一级：2个关键张，没有将牌Q
-* 加二级：2个关键张，有将牌Q
+1. X or XX：0或3个关键张`
+1. Pass：1或4个关键张`
+1. 加一级：2个关键张，没有将牌Q`
+1. 加二级：2个关键张，有将牌Q`
 
 [温桥版本](http://mylinux.langara.bc.ca/~ysu/all/displayone.php?postID=307&rootID=307&class=1&addhit=yes)
