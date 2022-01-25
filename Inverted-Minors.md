@@ -1,4 +1,4 @@
-* 1m-2m: Inverted minor,逼叫到局
+* 1m-2m: Inverted minor
 * on with passed hand, off after takeout X, off after overcall
 * 2D = 2-3 card C
 * 2H = GF(14+) semi-BAL 半均型逼局（2245）
