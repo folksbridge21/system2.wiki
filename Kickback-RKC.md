@@ -12,12 +12,13 @@ Note: <br/>
 3. 如果没有花色被加叫过，以最后一声叫牌的花色为准，高于四阶该花色的、最便宜的未叫品目叫品是反冲问叫。在这种进程中，将牌是临时的，问叫人可能会回到先前叫过的花色上。<br/>
 4. 如果没有同意的将牌花色，而且我们已一路叫到了四阶，这时的4NT是自然的，不逼叫。<br/>
 5. 答叫为 14， 30， 2 没有Q， 2 有Q<br/>
-6. if something is playable (可能是高花将牌的套）, it’s a suggestion to play. Then next step is kickback<br/>
-       >  * 1h 1s 2d 3c; 3h 4d 4s: kick back
-
+6. if 一个叫品 is playable (可能是高花可打套）, it’s a suggestion to play. Then next step is kickback<br/>
+       >  1h 1s 2d 3c; 3h 4d 4s: kick back for D, **4h is playable suit** ; <br/>
+       >  1d 1s 2c 2h; 3c 3s 3nt 4nt; quantitive； no agreed suit <br/>
+       >  1h 1s 3d 4d 4nt; 4nt is kb for D, 4h/4s 可以是可打套，会混淆，所以4nt是kb for d.
    
 **K问叫** <br/>
-K问叫保证联手有所有的关键张，包括将牌Q。不过K问叫不一定是5NT，它总是比五阶将牌花色高一级的叫品，在常规的反冲问叫进程中，就是五阶反冲叫品。<br/>
+K问叫保证联手有所有的关1h 1s 3d 4d 4nt键张，包括将牌Q。不过K问叫不一定是5NT，它总是比五阶将牌花色高一级的叫品，在常规的反冲问叫进程中，就是五阶反冲叫品。<br/>
 1. 在第一轮问叫之后，五阶反冲叫品是K问叫，答叫人按从近到远的方式答叫K。<br/>
 2. 问叫人能连续询问，答叫人要连续作答。<br/>
 3. 5NT是反冲花色的替代叫，答叫人和问叫人均可使用。<br/>
