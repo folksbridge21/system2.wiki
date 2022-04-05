@@ -12,8 +12,8 @@ Note: <br/>
 3. 如果没有花色被加叫过，以最后一声叫牌的花色为准，高于四阶该花色的、最便宜的未叫品目叫品是反冲问叫。在这种进程中，将牌是临时的，问叫人可能会回到先前叫过的花色上。<br/>
 4. 如果没有同意的将牌花色，而且我们已一路叫到了四阶，这时的4NT是自然的，不逼叫。<br/>
 5. 答叫为 14， 30， 2 没有Q， 2 有Q<br/>
-6：if something is playable (可能是高花将牌的套）, it’s a suggestion to play. Then next step is kickback
-* 1h 1s 2d 3c; 3h 4d 4s: kick back
+6. if something is playable (可能是高花将牌的套）, it’s a suggestion to play. Then next step is kickback<br/>
+       >  * 1h 1s 2d 3c; 3h 4d 4s: kick back
 
    
 **K问叫** <br/>
