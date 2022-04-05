@@ -7,4 +7,3 @@
 * 3m = Min Bal 低限均型, 1c-2c-3c (4+ min)
 * 3 new suit = Max un-balanced (short in the bid suit) 高限非均型 1c-2c-3d/3h/3s)
 * 3NT = to play, 14-15 hcp, balanced    1c-2c-3nt, 4c+, 14-15
-* **中限非均型怎么叫 ?（6-4-2-1, 15-17)**
