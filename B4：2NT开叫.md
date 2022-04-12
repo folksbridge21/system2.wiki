@@ -74,7 +74,7 @@ Note 2: 2C强梅花后的2NT也使用Muppet. Same sequences apply after 2C-2D-2H
         * 4D=play 4D
         * 4H=4144, slamish. Opener bids 4NT(non-forcing) or suit with fit(forcing)
         * 4S=1444, slamish. Opener bids 4NT(non-forcing) or suit with fit(forcing)
-* 2N-4C = Gerber (1430 answers)
+* 2N-4C = Gerber (03/14 answers)
 * 2N-4D = Texas transfer
 * 2N-4H = Texas transfer
 * 2N-4S = 22(54), slamish with 2+ KC in minors. Opener's 4N/5C/5D/6C/6D to play. 5H/5S= doubleton inviting to 7m
