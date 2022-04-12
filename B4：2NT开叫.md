@@ -33,7 +33,7 @@ Note 2: 2C强梅花后的2NT也使用Muppet. Same sequences apply after 2C-2D-2H
         * 4D=shows both majors
     * 3H=no 4 or 5 card majors 
         * 3S=relay to 3N (!)
-        * 3N=shows 4 ♥ and 5 ♠, asking opener to choose a game. May be passed(!).
+        * _**3N=shows 4 ♥ and 5 ♠, asking opener to choose a game. May be passed(!).**_
         * 4C=asks minor with one or both minors, slamish 
             * 4D= 4+ ♦, responder: 4H to KCB / 4N to play
             * 4H= 4+ ♣, responder: 4S to KCB / 4N to play
