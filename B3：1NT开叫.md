@@ -57,7 +57,7 @@
 > 1NT-2C-2M-4C，高花配合无单缺， 有轻微满贯兴趣。<br/>
 > 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按标准RKC答控制 <br/>
 
-* 1NT-4C: gerber asking, opener bid : 14/03/2 no slam inters/2 slam insteret
+* 1NT-4C: gerber asking, opener bid : 03/14/2 no slam inters/2 slam interest
 
 * [Lebensohl after 1NT open](https://github.com/folksbridge21/system2/wiki/Lebensohl-after-1NT)<br/>
 * [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
