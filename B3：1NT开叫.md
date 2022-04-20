@@ -24,12 +24,12 @@
    >  Jacoby trnasfer被插叫，应叫人Pass，表示没有三张，加倍表示对插叫套有惩罚能力，直接接受转换表示有3张以上<br/>
    >  超级接受： 4张待转移套，好的16点以上 <br/>
   > > 1NT-2D-3H:16-17 pts with 4 card H
-* 双高花的应叫 <br/>
+* 双高花的应叫 (5-4; 5-5) <br/>
 > 邀叫实力，5-4走2C, 再叫五张套。 1nt 2c 2d 2h, 5h4S; 5-5先转换 ，再叫第二套; 1nt 2d 2h 2s; 5-5M <br/>
 > **逼叫实力，5-4, 用smolen, 6-4, 1nt 2C 2D 4H , transfer to S, shows 4h and 6S**<br/>
 > 6张红心4张黑桃，1NT-2C-2D-4D, transfer to H, also shows 4S<br/>
-> 5-5 Major forcing, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
-> 5-5 Major slam interest, 1nt-2c-2d-4c  <br/>
+> **5-5 Major forcing**, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
+> **5-5 Major slam interest**, 1nt-2c-2d-4c  <br/>
 * 6张高花满贯兴趣的另外一种叫法<br/>
 > 1NT-2D-2H-4C，6张高花满贯兴趣 <br/>
 > 1NT-2D-2h-4D: 强烈满贯兴趣，开始RKC问叫 <br/>
