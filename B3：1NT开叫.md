@@ -63,10 +63,11 @@
 * [Overcall over partner's 1NT open](https://github.com/folksbridge21/system2/wiki/Overcall-over-partner%E2%80%99s-1NT)<br/>
 
 * 注意敌人争叫后系统on over 2C and X
-* 1NT 2C (x), opener pass deny Club stopper, didnt deny major, responder rdbl to resume stayman, opener bid 2M/2D means have club stopper  <br/>
+* 1NT 2C (x), opener pass deny Club stopper, didn‘t deny major, responder rdbl to resume stayman, opener bid 2M/2D means have club stopper, 在应叫人重启stayman后，开叫人2D表示没高花，2H表示4张黑桃，2S表示4张红心，应叫人可以根据牌情后续叫牌，这样的目的是保护有可能有止张的搭档的牌  <br/>
 > 1NT 2C (x) ?  <br/>
 > > Pass, no club stopper <br/>
 > > 2S, Spade, also have club stopper <br/>
+> > 如果pass, after 应叫人平衡位置再加倍重启stayman, 开叫人叫2M表示有另外一个4张高花，2D没高花。 
 
 * 注意敌人加倍transfer
 * 1NT-2D-(x)-,  <br/>
