@@ -3,7 +3,7 @@ Woolsey Defense to 1NT Openings [woolsey后续叫牌](http://www.jeff-goldsmith.
 
 
 for strong NT: Double = usually a 5-card minor and a 4-card major <br/>
-**for weak 1nt (11-15): double= Penalty : respond bid like 1nt open, sys on.**  <br/>
+**for weak 1nt (11-15): double= Penalty : point>=max like 13/14/15, respond bid like 1nt open, sys on.**  <br/>
 
 2C: = majors, respond bid 2D: asks for preference <br/>
 2D: = one of the majors <br/>
