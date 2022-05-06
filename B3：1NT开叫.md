@@ -31,8 +31,8 @@
 > **5-5 Major forcing**, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
 > **5-5 Major slam interest**, 1nt-2c-2d-4c  <br/>
 * 6张高花满贯兴趣的另外一种叫法<br/>
-> **1NT-2D-2H-4C，6张高花满贯兴趣** <br/>
-> 1NT-2D-2h-4D: 强烈满贯兴趣，开始RKC问叫<br/>
+> **1NT-2H-2S-4C，6张高花满贯兴趣** <br/>
+> 1NT-2H-2S-4D: 强烈满贯兴趣，开始RKC问叫,后续答关键张<br/>
 
 
 
@@ -55,7 +55,7 @@
 
 
 > 1NT-2C-2M-4C，高花配合无单缺， 有轻微满贯兴趣。<br/>
-> 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按标准RKC答控制 <br/>
+> 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按标准RKC答关键张<br/>
 
 * 1NT-4C: gerber asking, opener bid : 03/14/2 no slam inters/2 slam interest
 
