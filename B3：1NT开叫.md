@@ -33,8 +33,9 @@
 > 5-4两高花逼叫实力，用smolen, 1nt 2c 2d 3h (s5h4) <br/>
 > 6-4两高花逼叫实力, 6张黑桃4张红心，1nt 2C 2D 4H , transfer to S, shows 4h and 6S, 6张红心4张黑桃，1NT-2C-2D-4D, transfer to H, also shows 4S<br/>
 
-> **5-5 Major forcing**, 1nt-2h-2s-3h, all shows 5-5 gf  <br/>
-> **5-5 Major slam interest**, 1nt-2c-2d-4c  <br/>
+> **5-5 两高花逼叫**, 先转换到黑桃，再在3阶叫红心，1nt-2h-2s-3h, all shows 5-5 gf  <br/>
+> **5-5 两高花满贯兴趣**, stayman后叫4c; 1nt-2c-2d-4c  <br/>
+
 * 6张高花满贯兴趣的另外一种叫法<br/>
 > **1NT-2H-2S-4C，6张高花满贯兴趣** <br/>
 > 1NT-2H-2S-4D: 强烈满贯兴趣，开始RKC问叫,后续答关键张<br/>
