@@ -44,3 +44,6 @@
 * 1NT-(2NT)-3H/S: compete
 * 1NT-(2NT)-P-(3C/3D)-P-(P)-X: show 1 four card major, GF
 
+## *对手加倍后
+* 对手加倍表示两套牌，1nt-（x) -XX, 这个再加倍是有惩罚意向 （10 p+)
+* 对手加倍表示惩罚， 1nt- (x) -XX, 这个再加倍是启动逃跑进程，dont逃叫开始
