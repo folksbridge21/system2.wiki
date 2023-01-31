@@ -1,5 +1,34 @@
 # 2NT 开叫后的应叫和再叫
 
+2023-01-31 修改 （根据老胡2023-01-28 WeChat建议）
+不用modi puppet stayman, 用标准的。
+
+2nt-3s-3nt, to play 3nt
+2nt-3nt, 5s 4h
+2nt -3d-3h-3s, 5h 4s
+
+应叫人单套六张低花
+2nt-3s-3nt-4c/4d, slam, minorwood
+
+应叫人6-4 高花
+
+2nt-3c-3nt-4d, shows 6h, 4s
+2nt-3c-3nt-4h, shows 4h, 6s
+
+应叫人5-5 高花满贯兴趣
+2NT-4C
+
+应叫人 5-5高花没有满贯兴趣，先转移
+2NT-3H-3S-4H. two majors
+
+应叫人双低花：
+
+    1： 5-5低花没有满贯兴趣： 2nt 4s 
+    2： 5-5低花有满贯兴趣： 2nt 3s 3nt 4h/4s: 所叫高花是单张，后续新花是扣叫
+应叫人平均牌型，想打3nt, 用3S 接力到3nt
+2NT-3S-3NT
+
+--------------------------------下面部分我和老胡暂时不用
 * 我们用modified puppet stayman, 请注意并按照下面的叫牌和应叫序列小心叫牌
 
 * 转移叫被加倍后 2NT-3S-(x)的处理见： [对手加倍转移叫的处理](https://github.com/folksbridge21/system2/wiki/B4%EF%BC%9A2NT%E5%BC%80%E5%8F%AB#%E8%BD%AC%E7%A7%BB%E5%8F%AB%E8%A2%AB%E5%8A%A0%E5%80%8D%E5%90%8E%E7%9A%84)
