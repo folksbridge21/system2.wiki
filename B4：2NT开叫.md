@@ -28,7 +28,7 @@
 应叫人平均牌型，想打3nt, 用3S 接力到3nt
 2NT-3S-3NT
 
---------------------------------下面部分我和老胡暂时不用
+--------------------------------下面modi puppet stayman部分我和老胡暂时不用---------
 * 我们用modified puppet stayman, 请注意并按照下面的叫牌和应叫序列小心叫牌
 
 * 转移叫被加倍后 2NT-3S-(x)的处理见： [对手加倍转移叫的处理](https://github.com/folksbridge21/system2/wiki/B4%EF%BC%9A2NT%E5%BC%80%E5%8F%AB#%E8%BD%AC%E7%A7%BB%E5%8F%AB%E8%A2%AB%E5%8A%A0%E5%80%8D%E5%90%8E%E7%9A%84)
