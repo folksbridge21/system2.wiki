@@ -3,7 +3,9 @@
 2nt-3c standard puppet
 
 2nt-3s-3nt, to play 3nt
+
 2nt-3nt, 5s 4h
+
 2nt -3d-3h-3s, 5h 4s
 
 应叫人单套六张低花
