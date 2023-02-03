@@ -60,8 +60,9 @@
 > > 1NT-2C-2S-3H-3S-4D: H单张。。<br/>
 
 
-> 1NT-2C-2M-4C，高花配合无单缺， 有轻微满贯兴趣。<br/>
-> 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按标准RKC答关键张<br/>
+> 1NT-2C-2M-4C，高花配合无单缺， 有轻微满贯兴趣。示量邀请<br/>
+> 1NT-2C-2M-4D，高花配合，强烈满贯兴趣， RKC 问叫开始，后续按RKC 14/03答关键张<br/>
+> 1NT-2C-2M-4S/5C/5D: voidwood RKC, 后续按照03/14答叫
 
 * 1NT-4C: gerber asking, opener bid : 03/14/2 no slam inters/2 slam interest
 
