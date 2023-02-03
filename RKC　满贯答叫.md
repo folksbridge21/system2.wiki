@@ -24,7 +24,9 @@ If no trump suit has been clearly agreed, the King of the most recently bid suit
 > 1H-4H-4NT-5C-5D-5S: 有红心Q和SK, 1H-4H-4NT-5C-5D-5NT, 有红心Q，没有边花K。 1H-4H-4NT-5C-5D-5H, 没有红心Q.
 
 5C/5D/5H/5S答控制后，5NT是问特定的K，表明有5个关键张和将牌Q（或者联手10张将牌），有大满贯兴趣。答叫如下：<br/>
-> 在六阶叫低于将牌的新花，表明有K，有多个K，从最低级花色叫起。<br/>
+> 在六阶叫低于将牌的新花，表明有K，有多个K，从最低级花色叫起。问K者接着叫下一花色，是问此花色是否有K<br/>
+> > 1S-4S-4NT-5C-5NT-6C-6D, 6D是问同伴是不是还有DK, 有就叫大满贯。
+> > 1S-4S-4NT-5S-6C, 关键张齐全，问搭档梅花是不是有Q， 有就叫大满贯
 > 没有K叫回六阶将牌 （也可能有K高于将牌花色）<br/>
 
 
