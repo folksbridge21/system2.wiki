@@ -6,7 +6,7 @@
 开叫人可以用2NT继续询问应叫人高低限 <BR/>
 * 1m-2H/S-2NT: asking； 答叫如下
 > r
-* 1m-2H/S-2NT-3C:有单缺 
+* 1m-2H/S-2NT-3C: 低限有单缺， 5-5-2-1 etc 
 * 1m-2H/S-2NT-3D: 低限, 5-4-2-2，no extra length in major
 * 1m-2H/S-2NT-3H/S: extra length in the bid major (5-5, 6-4, etc...)
 * 1m-2H/S-2NT-3NT: 高限, 5-4-2-2
