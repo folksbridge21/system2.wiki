@@ -5,11 +5,11 @@
 
 开叫人可以用2NT继续询问应叫人高低限 <BR/>
 * 1m-2H/S-2NT: asking； 答叫如下
-> 
-* 1m-2H/S-2NT-3C: min hand, no extra length in major
-* 1m-2H/S-2NT-3D: max hand, no extra length in major
+> r
+* 1m-2H/S-2NT-3C:有单缺 
+* 1m-2H/S-2NT-3D: 低限, 5-4-2-2，no extra length in major
 * 1m-2H/S-2NT-3H/S: extra length in the bid major (5-5, 6-4, etc...)
-* 1m-2H/S-2NT-3NT: max hand, 5-4-2-2
+* 1m-2H/S-2NT-3NT: 高限, 5-4-2-2
 * 1m-2H/S-2NT-4H: 6-5 or longer in major
 
 
