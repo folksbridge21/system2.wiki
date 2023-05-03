@@ -4,8 +4,8 @@
 * 1m-2S: 5+S, 4+H, S>H, 10-11 points
 
 开叫人可以用2NT继续询问应叫人高低限 <BR/>
-* 1m-2H/S-2NT: asking； 答叫如下
-> r
+* 1m-2H/S-2NT: asking； 答叫如下：
+
 * 1m-2H/S-2NT-3C: 低限， 5-4-2-2，5-4-3-1 etc 
 * 1m-2H/S-2NT-3D: 高限有单缺, 5-4-3-1，no extra length in major
 * 1m-2H/S-2NT-3H/S: extra length in the bid major (5-5, 6-4, etc...)
