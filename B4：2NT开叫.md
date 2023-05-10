@@ -14,6 +14,11 @@
 
 应叫人5-5 高花满贯兴趣  
 2NT-4C  
+2NT-4C-4D, 开叫人对高花也有满贯兴趣， relay to 4h 2NT-4C-4D-4H
+> 2NT-4C-4D-4H-4S: RKC TO H, 后续14/30
+> 2NT-4C-4D-4H-4NT: RKC TO S,后续14/30
+> 2NT-4C-4H/4S/4NT: TO PLAY
+
 
 应叫人 5-5高花没有满贯兴趣，先转移  
 2NT-3H-3S-4H. two majors  
