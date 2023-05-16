@@ -1,4 +1,4 @@
-### Reverse Flannery: 
+### Reverse Flannery: on over 1C-(1D)-? 其他争叫情况下都off
    开叫人低花开叫后，应叫人的2H/2S表示45/55/46/56的双高花, 黑桃长度比红心长或者等长<BR/>
 * 1m-2H: 5+S, 4+H, S>H, 5-9 points
 * 1m-2S: 5+S, 4+H, S>H, 10-11 points
