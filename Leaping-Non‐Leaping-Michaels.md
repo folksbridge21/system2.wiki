@@ -13,6 +13,7 @@ After an enemy 3C, a 4D jump overcall shows diamonds and an unspecified major.
 2D-4C: C + one major <br/>
 3C-4D: D + one major <br/>
 
-Non-Leaping Michaels 
+Non-Leaping Michaels
+ 
 3D-4C: C + one major
 3M-4m: m + the other major
